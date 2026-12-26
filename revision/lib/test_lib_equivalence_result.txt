@@ -1,0 +1,59 @@
+Result of test_lib_equivalence.py, run 2026-12-25T10:11:42Z
+python 3.12.13, numpy 2.0.2
+
+PASS  gen == backbone gen, seed 3000 N 60000 confound False band False
+PASS  gen == policy gen,   seed 3000 N 60000 confound False band False
+PASS  gen == backbone gen, seed 3000 N 60000 confound True band False
+PASS  gen == policy gen,   seed 3000 N 60000 confound True band False
+PASS  gen == backbone gen, seed 3000 N 60000 confound True band True
+PASS  gen == policy gen,   seed 3000 N 60000 confound True band True
+PASS  gen == coverage gen, seed 3000 N 60000 (realistic)
+PASS  gen == backbone gen, seed 4007 N 60000 confound False band False
+PASS  gen == policy gen,   seed 4007 N 60000 confound False band False
+PASS  gen == backbone gen, seed 4007 N 60000 confound True band False
+PASS  gen == policy gen,   seed 4007 N 60000 confound True band False
+PASS  gen == backbone gen, seed 4007 N 60000 confound True band True
+PASS  gen == policy gen,   seed 4007 N 60000 confound True band True
+PASS  gen == coverage gen, seed 4007 N 60000 (realistic)
+PASS  gen == backbone gen, seed 9003 N 40000 confound False band False
+PASS  gen == policy gen,   seed 9003 N 40000 confound False band False
+PASS  gen == backbone gen, seed 9003 N 40000 confound True band False
+PASS  gen == policy gen,   seed 9003 N 40000 confound True band False
+PASS  gen == backbone gen, seed 9003 N 40000 confound True band True
+PASS  gen == policy gen,   seed 9003 N 40000 confound True band True
+PASS  gen == coverage gen, seed 9003 N 40000 (realistic)
+PASS  gen == backbone gen, seed 7001 N 40000 confound False band False
+PASS  gen == policy gen,   seed 7001 N 40000 confound False band False
+PASS  gen == backbone gen, seed 7001 N 40000 confound True band False
+PASS  gen == policy gen,   seed 7001 N 40000 confound True band False
+PASS  gen == backbone gen, seed 7001 N 40000 confound True band True
+PASS  gen == policy gen,   seed 7001 N 40000 confound True band True
+PASS  gen == coverage gen, seed 7001 N 40000 (realistic)
+PASS  gen == backbone gen, seed 5011 N 20000 confound False band False
+PASS  gen == policy gen,   seed 5011 N 20000 confound False band False
+PASS  gen == backbone gen, seed 5011 N 20000 confound True band False
+PASS  gen == policy gen,   seed 5011 N 20000 confound True band False
+PASS  gen == backbone gen, seed 5011 N 20000 confound True band True
+PASS  gen == policy gen,   seed 5011 N 20000 confound True band True
+PASS  gen == coverage gen, seed 5011 N 20000 (realistic)
+PASS  a_p changes only Dp and e_pca
+PASS  rcap changes only R
+PASS  cf_clf == backbone cf_clf (K=5)
+PASS  cf_reg == backbone cf_reg (K=5)
+PASS  msm == backbone msm
+PASS  gstar == backbone gstar (2.0)
+PASS  cap == backbone cap
+PASS  gini == backbone gini
+PASS  design_aipw == mean(m + Dp (R - m)/e)
+PASS  wq == coverage wq
+PASS  q1a == coverage q1a
+PASS  uplift_seed == backbone block C arithmetic
+PASS  pop_rates(a_p=-1.20): formula 0.29616 vs 10 million simulated 0.29617; band 0.45442 vs 0.45446; outside 0.24902 vs 0.24898
+PASS  pop_rates(a_p=-3.40): formula 0.05185 vs 10 million simulated 0.05186; band 0.09620 vs 0.09623; outside 0.03865 vs 0.03864
+PASS  pop_rates(a_p=-4.40): formula 0.02023 vs 10 million simulated 0.02023; band 0.03865 vs 0.03866; outside 0.01474 vs 0.01474
+PASS  solve_ap(0.02) = -4.411670 gives rate 0.02000000
+PASS  solve_ap(0.05) = -3.439810 gives rate 0.05000000
+PASS  solve_ap(0.10) = -2.655302 gives rate 0.10000000
+PASS  solve_ap(0.20) = -1.778048 gives rate 0.20000000
+
+ALL PASS

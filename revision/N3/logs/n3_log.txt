@@ -1,0 +1,42 @@
+2026-12-25T11:15:03Z  N3 start (API cost 0; spend cap 0.00 USD)
+setting 02pct     a_p -4.412  population audit rate 0.0200  in band 0.0382  outside band 0.0146
+setting 05pct     a_p -3.440  population audit rate 0.0500  in band 0.0929  outside band 0.0372
+setting 10pct     a_p -2.655  population audit rate 0.1000  in band 0.1780  outside band 0.0768
+setting 20pct     a_p -1.778  population audit rate 0.2000  in band 0.3289  outside band 0.1616
+setting archived  a_p -1.200  population audit rate 0.2962  in band 0.4544  outside band 0.2490
+population E[R], realistic regime: 0.297726 (simulation standard error 0.000477, 40000000 draws)
+2026-12-25T11:15:57Z  setting 02pct done (elapsed 53 s)
+2026-12-25T11:17:39Z  setting 05pct done (elapsed 156 s)
+2026-12-25T11:18:37Z  setting 10pct done (elapsed 214 s)
+2026-12-25T11:19:34Z  setting 20pct done (elapsed 271 s)
+2026-12-25T11:20:15Z  setting archived done (elapsed 312 s)
+
+N3 SUMMARY (realistic regime, 12 seeds per setting; +/- is 1.96 x SD / sqrt(seeds), as in the archived scripts)
+A. design estimator, N=60000
+  setting    a_p     rate%  band%  out%   audited  bias% mean+/-hw   [min, max]        SE%   95% cover: sample  population
+  02pct     -4.412   2.00   3.82   1.46     1194    +0.6 +/- 12.3  [ -28.9,  +42.9]   25.3   12/12             12/12
+  05pct     -3.440   5.00   9.29   3.72     2975    +0.5 +/-  4.6  [ -15.8,  +12.4]   12.8   12/12             12/12
+  10pct     -2.655  10.00  17.80   7.68     5995    -0.3 +/-  3.3  [  -9.4,   +8.7]    8.4   12/12             12/12
+  20pct     -1.778  20.00  32.89  16.16    11969    +0.3 +/-  2.0  [  -6.4,   +5.8]    6.0   12/12             12/12
+  archived  -1.200  29.62  45.44  24.90    17766    +2.1 +/-  1.4  [  -1.5,   +6.3]    5.2   12/12             11/12
+B. targeting, top 5% of declarations, N=60000 (50/50 split)
+  setting    clearance cap%  design cap%  uplift% mean+/-hw  [min, max]       ratio of means   audited train rows (with duty>0)
+  02pct         44.1           56.1      +29.6 +/- 10.2  [ -11.8,  +52.5]    +27.4              603 (56)
+  05pct         44.1           56.6      +30.3 +/-  9.1  [  +3.9,  +59.0]    +28.4             1488 (127)
+  10pct         44.1           55.6      +27.7 +/-  8.0  [  +3.2,  +50.8]    +26.0             2984 (227)
+  20pct         44.1           58.2      +34.2 +/-  9.7  [  +0.2,  +65.8]    +32.0             5984 (394)
+  archived      44.1           60.0      +38.3 +/-  9.6  [ +11.3,  +63.6]    +36.1             8890 (515)
+   uplift at top 1% and top 20% (mean +/- hw):
+  02pct     top 1%:  +21.7 +/- 19.0    top 20%:  +22.4 +/-  7.2
+  05pct     top 1%:  +40.5 +/- 10.2    top 20%:  +20.4 +/-  5.4
+  10pct     top 1%:  +42.8 +/-  7.6    top 20%:  +21.0 +/-  6.2
+  20pct     top 1%:  +54.9 +/-  9.0    top 20%:  +25.7 +/-  6.7
+  archived  top 1%:  +59.2 +/-  8.6    top 20%:  +28.6 +/-  6.1
+C. conformal coverage, nominal 90%, N=40000 (40/30/30 split), calibration within strata on the post-clearance arm
+  setting    band cover% [min, max]    outside%   band calibration points mean (min)   weighted marginal: band cover%
+  02pct       95.7 [ 93.5,  97.7]       94.4         107 (91)                           82.5
+  05pct       95.2 [ 94.0,  96.4]       95.5         255 (210)                           81.0
+  10pct       94.9 [ 93.3,  96.0]       95.5         494 (428)                           80.0
+  20pct       93.8 [ 91.9,  95.1]       94.9         906 (825)                           78.6
+  archived    93.3 [ 91.5,  94.9]       94.6        1262 (1165)                           78.8
+2026-12-25T11:20:15Z  N3 end. total wall 312 s

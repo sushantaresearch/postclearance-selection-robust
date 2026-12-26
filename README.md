@@ -1,93 +1,110 @@
 # Protecting Customs Revenue with Scarce Audit Capacity: Selection-Robust Targeting of Post-Clearance Undervaluation under Label Bias
 
-Reproducibility package for the paper *Protecting Customs Revenue with Scarce Audit Capacity: Selection-Robust Targeting of Post-Clearance Undervaluation under Label Bias* (sole author: Sushanta Paul).
+Reproducibility package, version 1.1.0, for the paper of the same title (sole author: Sushanta Paul).
 
-The paper recasts customs audit targeting as estimation and decision-making under selective labels. Clearance-stage inspection is selective, confounded, and structurally blind to a band of declarations; post-clearance audit reaches the full population on recorded features with selection probabilities the administration sets. Using the post-clearance arm as a full-support, ignorably-assigned arm, the method defines an identified recoverable-duty estimand (cross-fitted doubly-robust), certifies it with sensitivity and assumption-free bounds, targets robustly, and attaches selection-valid conformal intervals with calibrated abstention. It also derives a minimum audit-allocation rule.
+The paper treats customs audit targeting as estimation and decision-making under selective labels. Clearance-stage inspection is selective, is confounded, and never reaches a band of declarations. Post-clearance audit can reach every declaration, with probabilities that the administration sets. The code estimates the recoverable duty from that second arm, bounds it when the assumptions fail, compares targeting rules, attaches prediction intervals, and sizes the minimum audit rate.
 
-All experiments are simulation-based; no administrative data are used or required.
+**Data.** Everything is simulated, except one test on two public files of synthetic customs declarations made by others. Those files are not in this package; `revision/N6/DATA_SOURCES.md` gives their addresses, versions and checksums. No administrative, confidential or personal data are used.
 
-## Contents
+**What is new in version 1.1.0.** The folder `revision/` holds the scripts, results and logs of the analyses added in the revised paper, the rebuilt scripts for three results that version 1.0.2 did not contain (the double-robustness table, the nuisance-learner table and the inference check), a seeded version of the allocation check, and the scripts that draw the figures. The nine scripts in the main folder are unchanged. `scipy` is now pinned as well.
 
-| File | Reproduces |
-|------|------------|
-| `paper1_backbone.py` | Operating points (Section 5.1), identification ladder and estimator bias (Section 5.2, Table 2), held-out policy uplift (Section 5.3), and inspected-only evaluation bias (Section 5.4). |
-| `paper1_policy.py` | Fifty-seed policy-value numbers reported in Section 5.3: realistic and benign top-five-percent capture and relative uplift (by mean of ratios and by ratio of means, with confidence intervals), the monotone-decreasing budget sweep over the top one to twenty percent, and the inspected-only evaluation bias. Defaults to fifty seeds; pass an integer first argument to override. |
-| `paper1_prop6_verify.py` | Numerical confirmation of the minimum-audit-allocation rule, Proposition 6 (Section 4.5): variance scaling, the conformal informativeness floor, and that the derived rate predicts the operating boundary. |
-| `paper1_adverse_grid.py` | Adverse-DGP band-intensity sweep, Table 7 (Section 6.5): the policy uplift as a monotone function of the recoverable duty concentrated in the blind band. |
-| `paper1_consistency.py` | Finite-sample consistency check, Table 4 (Section 5.2): percent bias, standard error scaled by the square root of the sample size, and ninety-five-percent confidence-interval coverage of the design estimator across sample sizes, confirming the root-n rate of Proposition 1. |
-| `paper1_bandsize.py` | Blind-band-size robustness sweep (Section 6.6): band share, the recoverable duty the band conceals, the design estimator's percent bias, and clearance versus selection-robust top-five-percent capture and uplift as the band's covariate extent is varied. |
-| `paper1_ignorability.py` | Post-clearance ignorability-violation sensitivity sweep, Table 6 (Section 6.2): leaking the unobserved confounder into the audit logit with strength lambda, the design estimator's percent bias and the hidden-selection tilt as ignorability fails, and the marginal-sensitivity-model breakdown the design arm needs to still cover the population value. |
-| `paper1_coverage.py` | Conformal coverage and the calibrated-uncertainty layer (Section 5.4 and Section 6.1, 6.3, 6.4): the selection-valid coverage-by-stratum table (marginal versus Mondrian, on the clearance versus the post-clearance arm), the conformalized-quantile-regression risk-coverage curve and the deferred-duty abstention numbers, and the three uncertainty-layer stress tests, failing overlap on the blind band, small sample down to two thousand declarations, and noisy band stratification up to forty percent mislabeling. Pass `quick` as the first argument for a fast smoke check at reduced sample size and seed count. |
-| `paper1_attribution.py` | Supplementary Figure S1 (Section S3): the global permutation feature importances of the Stage-1 duty-scoring model, and the assumption-free Manski lower bound (about 71 percent of the true population value). |
+## Which script gives which result
 
-## Requirements
+Table and figure numbers are those of the revised paper. S: Supplementary Material.
 
-CPU only; CPython 3.11 or newer. Pinned versions (see `requirements.txt`):
+| Result | Script | Output |
+|---|---|---|
+| Section 5.1, operating points; Table 5; Figure 2 | `paper1_backbone.py` | `revision/N0/logs/paper1_backbone.py.log` |
+| Section 5.2, the naive inspected mean split into its two sources | `revision/N17/run_n17.py` | `revision/N17/results/n17_summary.csv` |
+| Section 5.2, sharp breakdown values on the clearance arm | `revision/N8/run_n8.py` | `revision/N8/results/n8_summary_clearance_arm.csv` |
+| Table 6, double robustness | `revision/N1/n1_table3_double_robustness.py` | `revision/N1/results/n1_table3_summary.csv` |
+| Section 5.2, inference check with 30 seeds | `revision/N1/n1_inference_check.py` | `revision/N1/results/n1_inference_summary.csv` |
+| Table 7, sample size | `paper1_consistency.py`; coverage of the population mean: `revision/N1/n1x_table4_population_coverage.py` | `revision/N1/results/n1x_table4_summary.csv` |
+| Table 8, nuisance learners | `revision/N1/n1_table5_nuisance_learners.py` | `revision/N1/results/n1_table5_summary.csv` |
+| Section 5.3, policy value | `paper1_policy.py` | `revision/N0/logs/paper1_policy.py.log` |
+| Section 5.3, evaluation with the selected declarations held fixed | `revision/N14/run_n14.py`, part B | `revision/N14/results/n14_summary_AB.csv` |
+| Section 5.4; Figures 3 and 4 | `paper1_coverage.py`; weighted intervals: `revision/N16/run_n16.py` | `revision/N0/logs/paper1_coverage.py.log`, `revision/N16/results/n16_summary.csv` |
+| Section 5.5, Table 9, lower audit rates | `revision/N9/run_n9.py`, `revision/N9/summarize_n9.py`; standard errors with unequal probabilities: `revision/N14/run_n14.py`, part C | `revision/N9/N9_summary.csv`, `revision/N14/results/n14_summary_CDEGH.csv` |
+| Table 10, sample size at lower audit rates | `revision/N11/run_n11.py` | `revision/N11/results/n11_summary.csv` |
+| Section 6.1, Figure 5, overlap | `paper1_coverage.py` | `revision/N0/logs/paper1_coverage.py.log` |
+| Table 11, ignorability | `paper1_ignorability.py`; sharp intervals: `revision/N8/run_n8.py` | `revision/N8/results/n8_summary_design_arm.csv` |
+| Table 12, duty share of the band | `paper1_adverse_grid.py` | `revision/N0/logs/paper1_adverse_grid.py.log` |
+| Table 13, size of the band | `paper1_bandsize.py` | `revision/N0/logs/paper1_bandsize.py.log` |
+| Table 14; Tables S2 to S5 | `revision/N2/run_n2.py` (cap), `N3/run_n3.py` (audit rate), `N4/run_n4.py` (form of the generator), `N5/run_n5.py` (folds, split) | `results/` of each folder |
+| Table 15; Tables S7 to S9, eight audit cycles | `revision/N7/run_n7.py`, `revision/N10/run_n10.py` | `results/` of each folder |
+| Section 6.4, low-rate stress | `revision/N9/run_n9.py`; `revision/N9/extra_stress_counts.py` | `revision/N9/logs/rate05/`, `revision/N9/extra_stress_counts.csv` |
+| Section 6.9, Table 16; Tables S13 and S14, two public files | `revision/N6/run_n6.py`; weighted coverage and fixed-file standard error: `revision/N16/run_n16.py`; bands from the training half: `revision/N15/run_n15.py` | `results/` of each folder |
+| Section 4.5, Table S6, allocation check | `revision/N9/code_variants/paper1_prop6_verify.py` (seeded); `paper1_prop6_verify.py` (first version, not seeded) | `revision/N9/logs/prop6_seeded_with_band_rates/` |
+| Table S10, sensitivity intervals at fixed strength | `revision/N8/run_n8.py` | `revision/N8/results/n8_summary_design_arm.csv` |
+| Tables S11 and S12, conformal layer | `revision/N12/run_n12.py`; weighted columns of Table S11: `revision/N16/run_n16.py` | `revision/N12/results/n12_summary.csv`, `revision/N16/results/n16_summary.csv` |
+| Proposition 3(iii) and Proposition 6(ii) in the population; odds ratios under the leak; factors of the Student interval; check of the breakdown search | `revision/N14/run_n14.py`, parts D to H | `revision/N14/results/` |
+| Section S2, lower bound of the audit probability; calibration share in the allocation rule | `revision/N13/run_n13.py` | `revision/N13/results/n13_summary.csv` |
+| Figure S1, feature attribution | `paper1_attribution.py` | `revision/N0/logs/paper1_attribution.py.log` |
+| Figure 1 | `revision/figures/make_fig_pipeline.py` | drawn without data |
+| Figures 2 to 5 and S1 | `revision/figures/make_result_figures.py` | reads the logs and results listed above |
 
-```
-numpy==2.0.2
-scikit-learn==1.6.1
-matplotlib==3.10.8
-```
+## Sizes and seeds
+
+`i` and `r` count from zero. "Data" is the seed of the simulated data set, "split" the seed that shuffles it. Cross-fitting uses five shuffled folds with fold seed `i`; every learner has `random_state=0`.
+
+| Result | Declarations | Number | Seeds |
+|---|---|---|---|
+| Operating points (Table 3) | 60,000 | 4 | data 1000+i |
+| Table 5 | 60,000 | 12 | data 3000+i |
+| Table 6 | 40,000 | 8 | data 7000+i |
+| Table 7 and Table 10 | 5,000 to 80,000 | 20 | data 3000+i |
+| Table 8 | 40,000 | 8 | data 3000+i |
+| Inference check | 40,000 | 30 | data 7000+i |
+| Uplift (Section 5.3, Table 9) | 60,000 | 50 | data 4000+i, split 10+i, halves |
+| Evaluation on inspected declarations only | 60,000 | 50 | data 5000+i, split 20+i, halves |
+| Coverage, absolute residual | 40,000 | 8 | data 9000+i, split 100+i, 40/30/30 |
+| Coverage, adaptive intervals; deferral | 40,000 | 6 | the first six of the line above |
+| Stress: overlap | 20,000 | 6 | data 7000+i, split 50+i |
+| Stress: sample size | 2,000 to 40,000 | 8 | data 7000+i, split 50+i |
+| Stress: mislabeled band | 40,000 | 6 | data 7000+i, flips 50+i, split 70+i |
+| Table 11, and Table S10 | 60,000 | 12 | data 7000+i |
+| Table 12 | 60,000 | 12 | see the script; split 10+i |
+| Table 13 | 60,000 | 10 | data 7000+i, split 10+i |
+| Tables S2 to S5 | 60,000; 40,000 for coverage | 12; 8 for coverage | as Table 5, the uplift and the coverage |
+| Eight cycles | 60,000 per cycle | 12 | data 50000+100r+t (t = 0: first training sample, not used again), draws 60000+100r+t |
+| Two public files | the whole file | 12 | arms 80000+r, folds r, halves 10+r, conformal split 100+r |
+
+Ties in a score are broken by the order of the declarations.
+
+## Run it
+
+CPython 3.12.13 was used; 3.11 or newer is needed. CPU only.
 
 ```bash
 pip install -r requirements.txt
+python paper1_backbone.py                      # each of the nine scripts runs alone and prints its results
+python -u revision/N12/run_n12.py revision     # the added analyses take the folder "revision" as argument
+python revision/figures/make_result_figures.py revision <output folder>
 ```
 
-Each script is self-contained and prints its results. Run any of them directly:
+`revision/README.md` says how each added analysis is run. Every random draw is seeded, with one exception: `paper1_prop6_verify.py` of the first version leaves the seed of one reference model open, so its last digits change from run to run; use the seeded version. With the pinned packages the printed numbers come back to the digits shown. On other versions the third or fourth digit can move.
 
-```bash
-python paper1_backbone.py
-python paper1_policy.py
-python paper1_prop6_verify.py
-python paper1_adverse_grid.py
-python paper1_consistency.py
-python paper1_bandsize.py
-python paper1_ignorability.py
-python paper1_coverage.py        # add `quick` for a fast smoke check
-python paper1_attribution.py
-```
+## Read this with the results
 
-On a single CPU the backbone runs in roughly six to nine minutes at `N=60000` and twelve seeds; `paper1_policy.py` at its fifty-seed default and `paper1_coverage.py` at full scale (it fits cross-fitted estimators inside the overlap and small-sample stress sweeps) are the longest, the others are faster; `paper1_coverage.py quick` runs the same cross-fitted pipeline at reduced sample size and seed count and finishes in a few minutes rather than the full runtime. Library versions are pinned so the reported numbers reproduce exactly; on a different stack the qualitative results hold and the third or fourth significant digit may move.
+- The simulated post-clearance audit rate of the main setting (29.6 percent) is far above any rate that we found reported. The targeting gain is about 40 percent there and about a quarter at audit rates of two to five percent.
+- On the two public files the estimate and the intervals hold. The targeting gain appears in only one of the two files at the higher rate and in neither at a rate of five percent.
+- With an estimated audit probability the estimator fails in small samples at low audit rates (Table 10). Use the known probabilities.
+- The sensitivity interval of `paper1_ignorability.py` is the weight-tilt interval. It is valid but wider than necessary. The sharp interval of `revision/N8` covers strong hidden selection only at larger values of the sensitivity parameter.
+- The function `cf_reg` falls back to the mean of all audited duties when a training fold holds 20 audited declarations or fewer. That mean includes the fold left out, so the fallback should not be relied on. It does not act in the reported runs (`revision/N13`, part C).
+- The function `wq` leaves out the weight that the weighted conformal quantile gives to the new declaration. `revision/lib/test_point_quantile.py` holds the full version, and the paper reports the weighted intervals of `revision/N16`.
+- In `paper1_coverage.py` the line "Mondrian, clearance arm" prints an overall coverage of about 74 percent. It counts the missing interval of the band as a miss and is not used in the paper.
+- Under mislabeling of the band the intervals of `paper1_coverage.py` become narrower, not wider (Table S12).
 
-## Environment and seeds
+## Use of AI
 
-CPython 3.11 or newer (required by the pinned `numpy`, `scikit-learn`, and `matplotlib`); CPU only and OS-independent. All randomness is seeded explicitly inside each script with fixed base seeds (for example 1000 for the operating points, 3000 for the identification ladder, 4000 for the uplift split, and 5000 for the inspected-only check) offset by the replicate index, so every run is deterministic. Installing the pinned packages into a clean environment reproduces the reported values.
-
-## Expected outputs
-
-**`paper1_backbone.py`** (realistic configuration, `N=60000`, twelve seeds):
-
-- Operating points: fraud prevalence about 3.1 percent, clearance inspection rate about 12.5 percent, hit rate among inspected about 5.1 percent, Gini of recoverable duty about 0.604; the blind band is about 23 percent of declarations and holds about 71 percent of recoverable duty.
-- Identification ladder (percent error versus the true population value): naive about +20, clearance IPW about -51, clearance AIPW about -52, design (post-clearance) AIPW about +2.
-- Held-out policy uplift (top five percent): clearance-trained capture about 44 percent, selection-robust capture about 61 percent, uplift about +40 percent at realistic and about +2 percent at benign.
-- Inspected-only evaluation bias (top five percent): the field protocol scores the selection-robust policy about sixteen points below its true value (the headline figure is the fifty-seed estimate from `paper1_policy.py`; the twelve-seed backbone run reproduces it to within sampling noise).
-
-**`paper1_policy.py`** (realistic and benign regimes, fifty seeds): in the realistic regime the selection-robust policy captures about 60.9 percent of recoverable duty at a top-five-percent budget against about 44.6 percent for the clearance-trained policy, a relative uplift of about +38.6 percent (ninety-five-percent confidence interval about plus or minus 5.4) by mean of ratios and about +36.3 percent by ratio of means. The budget sweep is strictly monotone decreasing, from about +54.9 percent at top one percent through about +38.6 percent at top five percent to about +26.0 percent at top twenty percent, so the advantage is largest where audit capacity is scarcest. In the benign regime the two policies are statistically indistinguishable (about +1.4 percent, confidence interval about plus or minus 2.7). The inspected-only evaluation understates the selection-robust policy's captured-duty share by about sixteen points (confidence interval about plus or minus 1.8) relative to the oracle.
-
-**`paper1_prop6_verify.py`**: empirical and predicted standard-error ratios near one across band audit rates with negligible bias; finite ninety-percent intervals once the calibration count clears the informativeness floor; and at a representative target the derived rate is met exactly at the operating boundary and fails just below it, confirming the rule predicts the boundary rather than being fitted to it.
-
-**`paper1_consistency.py`** (twenty seeds): from ten thousand declarations upward the percent bias stays within sampling noise of zero, the standard error scaled by the square root of the sample size holds near four (the root-n rate of Proposition 1), and the influence-function interval covers the population value in every seed; the five-thousand-declaration row shows a downward small-sample bias, wide across-seed dispersion, and one interval miss out of twenty, marking the marginal regime. Defaults to twenty seeds; pass an integer first argument to override.
-
-**`paper1_adverse_grid.py`**: benign uplift about +2 percent; at the calibrated operating point the band holds about 70 percent of recoverable duty with clearance capture about 44 percent, selection-robust capture about 60 percent, and uplift about +38 percent; the uplift rises monotonically with the band's duty share (about +1 percent when the band holds only its proportional share, to about +88 percent when it holds most of the duty).
-
-**`paper1_bandsize.py`**: as the blind band is widened from about a tenth to about two-fifths of declarations (concealing from about half to about five-sixths of recoverable duty), the design estimator stays essentially unbiased, the selection-robust top-five-percent capture holds near sixty percent, and the uplift over the clearance-trained policy stays large (about forty percent, rising toward forty-five as the band hides more duty). The twenty-three-percent row reproduces the calibrated operating point.
-
-**`paper1_ignorability.py`**: at lambda equal to zero the design estimator's bias is within sampling noise of the +2 percent reported for the realistic regime; as the audit logit's dependence on the unobserved confounder rises, the hidden-selection tilt grows toward a full standard deviation and the point estimate's bias climbs monotonically to about +32 percent, yet the marginal-sensitivity-model bound taken at the clearance-arm breakdown (Gamma star about 1.65) covers the population value in every seed across the whole violation range, because the design arm itself needs only Gamma star about 1.06 to 1.34. The point estimate is sensitive to the assumption; the sensitivity interval the paper recommends reporting alongside it is not.
-
-**`paper1_coverage.py`** (realistic configuration; full scale `N=40000` with six to eight seeds, nominal 90 percent):
-- Part A, coverage by stratum (Section 5.4): the marginal interval calibrated on the population covers the blind (cold) band at only about 79 percent, while covering the routine region at about 94 percent; the Mondrian (stratum-conditional) interval calibrated on the post-clearance arm covers both strata near about 94 percent with roughly 1,250 to 1,300 band calibration declarations; the clearance arm yields zero band calibration declarations (no defined band interval, shown as a zero bar) and its marginal coverage falls to about 74 percent. These are the numbers in the coverage-by-stratum figure.
-- Part B, risk-coverage and abstention (Section 5.4): the conformalized-quantile-regression intervals hold near-nominal stratum-conditional coverage; deferring the widest ten percent of declarations concentrates about 76 to 77 percent of recoverable duty in the deferred set, and deferring thirty percent raises the deferred share to about 92 percent. These are the numbers in the risk-coverage figure.
-- Part C, failing overlap (Section 6.1): as the post-clearance audit probability on the band falls, the band calibration set collapses from hundreds of declarations toward single digits and the point estimate's bias explodes, while stratum-conditional cold-band coverage stays within sampling noise of nominal throughout (the overlap-breakdown figure).
-- Part D, small sample (Section 6.3): the point estimate is unusable at two thousand declarations (large bias and across-seed dispersion) and becomes reliable from about ten thousand upward, while cold-band coverage stays near nominal at every sample size; intervals widen rather than losing validity.
-- Part E, noisy stratification (Section 6.4): coverage on the true blind band holds within sampling noise of nominal through mislabeling of about one fifth of the band, and degrades only under gross misidentification (forty percent). On a different software stack the qualitative results hold and the third or fourth significant digit may move; the `quick` mode uses a smaller sample and fewer seeds and is indicative only.
+The code was written with the help of AI tools (Anthropic Claude and OpenAI ChatGPT), and a draft of the revised paper and part of the code were reviewed by further AI tools. The paper's declaration says how. The author is responsible for it.
 
 ## License
 
-Code released under the MIT License (see `LICENSE`).
+Code: MIT License (`LICENSE`). Results files, logs and tables: CC BY 4.0 (`LICENSE-DATA.md`).
 
 ## Citation
 
-If you use this code, please cite the paper. This reproducibility package is permanently archived on Zenodo at https://doi.org/10.5281/zenodo.20941356 (concept DOI, which always resolves to the latest archived version):
+Paul, S. (2026). *Protecting Customs Revenue with Scarce Audit Capacity: Selection-Robust Targeting of Post-Clearance Undervaluation under Label Bias: Reproducibility Package* (Version 1.1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25637570
 
-Paul, S. (2026). *Protecting Customs Revenue with Scarce Audit Capacity: Selection-Robust Targeting of Post-Clearance Undervaluation under Label Bias: Reproducibility Package* [Software]. Zenodo. https://doi.org/10.5281/zenodo.20941356
+All versions from 1.1.0 on: https://doi.org/10.5281/zenodo.25637569. Versions 1.0.1 and 1.0.2: https://doi.org/10.5281/zenodo.20941356.

@@ -1,0 +1,20 @@
+2026-12-25T16:42:24Z  N10 start (API cost 0)
+2026-12-25T16:47:23Z  capacity 0.050 done (elapsed 300 s)
+2026-12-25T16:58:01Z  capacity 0.020 done (elapsed 937 s)
+check: status quo and 0.5% flat rate against N7, largest difference 0.000e+00
+  k0.05 floor_0.000    capture c1 43.1 late 63.7 last 70.0 | total err +52.9 +/- 12.4 rmse 98.0 pooled 44.4 cover None/0 | band err +7.8 +/- 4.6 rmse 32.9 cover None/0 | outside err n/a | audits 3000 (3000 to 3000) band share 69.9
+  k0.05 floor_0.005    capture c1 41.9 late 62.9 last 67.9 | total err -2.4 +/- 6.0 rmse 24.0 pooled 11.5 cover 69/84 | band err -0.9 +/- 5.2 rmse 23.8 cover 61/84 | outside err n/a | audits 3000 (2960 to 3050) band share 67.1
+  k0.05 floor_0.010    capture c1 40.7 late 61.3 last 65.8 | total err +0.6 +/- 4.8 rmse 20.6 pooled 9.9 cover 75/84 | band err +0.5 +/- 5.5 rmse 20.5 cover 69/84 | outside err n/a | audits 2998 (2945 to 3068) band share 61.8
+  k0.05 floor_0.020    capture c1 36.9 late 56.6 last 60.3 | total err +2.3 +/- 3.2 rmse 17.0 pooled 6.6 cover 74/84 | band err +3.8 +/- 4.1 rmse 17.7 cover 75/84 | outside err n/a | audits 2998 (2915 to 3112) band share 53.5
+  k0.05 floor_0.050    capture c1 4.9 late 4.9 last 4.8 | total err -2.4 +/- 2.9 rmse 17.3 pooled 5.6 cover 78/84 | band err -1.7 +/- 4.0 rmse 19.8 cover 80/84 | outside err n/a | audits 3004 (2858 to 3136) band share 22.9
+  k0.05 status_quo     capture c1 43.1 late 43.1 last 43.1 | total err -47.7 +/- 3.5 rmse 48.1 pooled 48.0 cover None/0 | band err -58.5 +/- 5.0 rmse 59.2 cover None/0 | outside err n/a | audits 3000 (3000 to 3000) band share 19.8
+  k0.05 band_only      capture c1 40.7 late 60.2 last 63.6 | total err +39.5 +/- 6.0 rmse 77.3 pooled 35.6 cover None/0 | band err +1.2 +/- 2.1 rmse 7.9 cover 78/84 | outside err +136.5 | audits 2998 (2909 to 3072) band share 79.8
+  k0.05 band_plus      capture c1 38.7 late 58.1 last 61.1 | total err -0.5 +/- 4.3 rmse 17.8 pooled 6.8 cover 76/84 | band err +1.2 +/- 2.2 rmse 7.8 cover 77/84 | outside err -5.0 | audits 2999 (2896 to 3094) band share 75.1
+  k0.02 floor_0.000    capture c1 29.2 late 40.3 last 47.1 | total err -70.9 +/- 17.6 rmse 147.4 pooled 73.8 cover None/0 | band err -4.5 +/- 15.5 rmse 118.0 cover None/0 | outside err n/a | audits 1200 (1200 to 1200) band share 76.1
+  k0.02 floor_0.005    capture c1 25.9 late 38.0 last 41.6 | total err +2.0 +/- 7.8 rmse 35.1 pooled 12.3 cover 77/84 | band err +4.4 +/- 9.4 rmse 40.6 cover 74/84 | outside err n/a | audits 1200 (1160 to 1256) band share 63.6
+  k0.02 floor_0.010    capture c1 21.9 late 32.4 last 34.9 | total err +4.3 +/- 6.2 rmse 33.6 pooled 11.9 cover 73/84 | band err +7.4 +/- 6.9 rmse 40.0 cover 74/84 | outside err n/a | audits 1199 (1146 to 1266) band share 50.3
+  k0.02 floor_0.020    capture c1 1.9 late 2.1 last 2.2 | total err +1.7 +/- 4.8 rmse 26.0 pooled 8.3 cover 80/84 | band err +2.5 +/- 5.9 rmse 29.9 cover 80/84 | outside err n/a | audits 1199 (1121 to 1311) band share 22.9
+  k0.02 status_quo     capture c1 29.2 late 29.4 last 29.3 | total err -51.9 +/- 2.7 rmse 52.2 pooled 52.1 cover None/0 | band err -69.4 +/- 3.7 rmse 69.8 cover None/0 | outside err n/a | audits 1200 (1200 to 1200) band share 20.0
+  k0.02 band_only      capture c1 14.4 late 19.2 last 19.8 | total err -317.2 +/- 96.5 rmse 388.7 pooled 313.8 cover None/0 | band err -1.2 +/- 1.9 rmse 12.7 cover 82/84 | outside err -1111.8 | audits 1200 (1102 to 1282) band share 97.0
+  k0.02 band_plus      capture c1 5.5 late 5.4 last 5.2 | total err -0.9 +/- 6.7 rmse 33.7 pooled 12.5 cover 80/84 | band err -3.2 +/- 3.0 rmse 15.8 cover 78/84 | outside err +4.8 | audits 1267 (1166 to 1347) band share 81.8
+2026-12-25T16:58:01Z  N10 end. total wall 937 s

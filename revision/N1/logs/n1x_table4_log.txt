@@ -1,0 +1,17 @@
+2026-12-25T12:05:51Z  N1x (Table 4 with population coverage) start (API cost 0; spend cap 0.00 USD)
+population E[R], realistic regime: 0.297726 (simulation standard error 0.000477, 40000000 draws)
+2026-12-25T12:06:50Z  N=5000 done (elapsed 59 s)
+2026-12-25T12:07:47Z  N=10000 done (elapsed 116 s)
+2026-12-25T12:08:30Z  N=20000 done (elapsed 159 s)
+2026-12-25T12:09:22Z  N=40000 done (elapsed 211 s)
+2026-12-25T12:10:07Z  N=80000 done (elapsed 257 s)
+
+N1x SUMMARY. Table 4 protocol (realistic regime, 20 seeds) with coverage of the population mean added
+       N   bias% vs realised mean   SE x sqrt(N)   95% covers realised mean   95% covers population mean   90%: realised / population   SE / SD(estimates)   SE / SD(errors)   same as archived Table 4
+    5000     -9.4 +/-  9.8           5.70          19/20                      19/20                        19/20 / 18/20                 1.03                 1.12              yes
+   10000     -0.7 +/-  2.1           4.14          20/20                      18/20                        20/20 / 18/20                 1.15                 2.96              yes
+   20000     +0.3 +/-  2.3           3.89          20/20                      18/20                        20/20 / 17/20                 0.89                 1.77              yes
+   40000     -0.4 +/-  1.7           3.82          20/20                      20/20                        20/20 / 18/20                 1.05                 1.62              yes
+   80000     +0.8 +/-  1.3           3.78          20/20                      19/20                        20/20 / 19/20                 1.19                 1.46              yes
+  rows whose first four columns equal the archived Table 4 log: 5 of 5
+2026-12-25T12:10:07Z  N1x end. total wall 257 s

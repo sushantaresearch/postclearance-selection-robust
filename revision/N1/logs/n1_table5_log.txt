@@ -1,0 +1,105 @@
+2026-12-25T11:43:16Z  N1b (Table 5) start (API cost 0; spend cap 0.00 USD). Settings: {"calibration": {"cv": 5, "method": "sigmoid"}, "hgb": {"max_iter": 120, "random_state": 0}, "logistic": {"max_iter": 1000}, "rf": {"n_estimators": 100, "n_jobs": -1, "random_state": 0}, "ridge": {}}
+2026-12-25T11:43:21Z  hgb seed 0 done (5 s)
+2026-12-25T11:43:26Z  hgb seed 1 done (5 s)
+2026-12-25T11:43:32Z  hgb seed 2 done (5 s)
+2026-12-25T11:43:37Z  hgb seed 3 done (6 s)
+2026-12-25T11:43:43Z  hgb seed 4 done (5 s)
+2026-12-25T11:43:48Z  hgb seed 5 done (5 s)
+2026-12-25T11:43:53Z  hgb seed 6 done (5 s)
+2026-12-25T11:43:58Z  hgb seed 7 done (5 s)
+2026-12-25T11:43:58Z  linear seed 0 done (0 s)
+2026-12-25T11:43:59Z  linear seed 1 done (0 s)
+2026-12-25T11:43:59Z  linear seed 2 done (0 s)
+2026-12-25T11:43:59Z  linear seed 3 done (0 s)
+2026-12-25T11:43:59Z  linear seed 4 done (0 s)
+2026-12-25T11:43:59Z  linear seed 5 done (0 s)
+2026-12-25T11:43:59Z  linear seed 6 done (0 s)
+2026-12-25T11:44:00Z  linear seed 7 done (0 s)
+
+N1b SUMMARY. Table 5 rebuilt: percent bias against the realised mean, realistic regime (N=40000, 8 seeds, data seeds 3000 to 3007)
+  learner                     clearance IPW      clearance AIPW     design [min, max]                | printed            | probabilities clipped: clearance, post-clearance
+  Gradient boosting (HGB)      -52.80 (+/- 2.2)   -49.96 (+/- 4.5)   +2.64 (+/- 2.3) [ -2.6,  +6.3]  |  -52.8  -50.0   +2.6 | 0.000, 0.000
+  Logistic and ridge           -55.44 (+/- 1.8)   -63.19 (+/- 2.7)  +18.75 (+/- 4.0) [ +9.8, +27.0]  |  -55.4  -63.2  +18.7 | 0.000, 0.000
+  cells equal to the printed table at one decimal: 6 of 6
+2026-12-25T11:44:00Z  N1b end. total wall 44 s
+2026-12-25T11:48:22Z  N1b (Table 5) start (API cost 0; spend cap 0.00 USD). Settings: {"calibration": {"cv": 5, "method": "sigmoid"}, "hgb": {"max_iter": 120, "random_state": 0}, "logistic": {"max_iter": 1000}, "rf": {"n_estimators": 100, "n_jobs": -1, "random_state": 0}, "ridge": {}}
+2026-12-25T11:49:06Z  rf seed 0 done (44 s)
+2026-12-25T11:49:51Z  rf seed 1 done (44 s)
+2026-12-25T11:50:36Z  rf seed 2 done (46 s)
+2026-12-25T11:51:23Z  rf seed 3 done (46 s)
+2026-12-25T11:52:10Z  rf seed 4 done (47 s)
+2026-12-25T11:52:54Z  rf seed 5 done (44 s)
+2026-12-25T11:53:37Z  rf seed 6 done (44 s)
+2026-12-25T11:54:22Z  rf seed 7 done (45 s)
+
+N1b SUMMARY. Table 5 rebuilt: percent bias against the realised mean, realistic regime (N=40000, 8 seeds, data seeds 3000 to 3007)
+  learner                     clearance IPW      clearance AIPW     design [min, max]                | printed            | probabilities clipped: clearance, post-clearance
+  Gradient boosting (HGB)      -52.80 (+/- 2.2)   -49.96 (+/- 4.5)   +2.64 (+/- 2.3) [ -2.6,  +6.3]  |  -52.8  -50.0   +2.6 | 0.000, 0.000
+  Random forest                -81.82 (+/- 2.1)   -58.05 (+/- 8.2)   -1.94 (+/- 3.6) [ -9.8, +10.1]  |  -75.5  -57.9   -1.8 | 0.202, 0.003
+  Logistic and ridge           -55.44 (+/- 1.8)   -63.19 (+/- 2.7)  +18.75 (+/- 4.0) [ +9.8, +27.0]  |  -55.4  -63.2  +18.7 | 0.000, 0.000
+  cells equal to the printed table at one decimal: 6 of 9
+2026-12-25T11:54:22Z  N1b end. total wall 360 s
+2026-12-25T11:54:25Z  N1b (Table 5) start (API cost 0; spend cap 0.00 USD). Settings: {"calibration": {"cv": 5, "method": "sigmoid"}, "hgb": {"max_iter": 120, "random_state": 0}, "logistic": {"max_iter": 1000}, "rf": {"n_estimators": 100, "n_jobs": -1, "random_state": 0}, "ridge": {}}
+2026-12-25T11:58:59Z  rf_cal seed 0 done (273 s)
+2026-12-25T12:04:18Z  rf_cal seed 1 done (319 s)
+2026-12-25T12:10:18Z  N1b (Table 5) start (API cost 0; spend cap 0.00 USD). Settings: {"calibration": {"cv": 5, "method": "sigmoid"}, "hgb": {"max_iter": 120, "random_state": 0}, "logistic": {"max_iter": 1000}, "rf": {"n_estimators": 200, "n_jobs": -1, "random_state": 0}, "ridge": {}}
+2026-12-25T12:11:45Z  rf seed 0 done (86 s)
+2026-12-25T12:13:11Z  rf seed 1 done (86 s)
+2026-12-25T12:14:38Z  rf seed 2 done (87 s)
+2026-12-25T12:16:01Z  rf seed 3 done (83 s)
+2026-12-25T12:17:22Z  rf seed 4 done (82 s)
+2026-12-25T12:18:41Z  rf seed 5 done (79 s)
+2026-12-25T12:20:00Z  rf seed 6 done (79 s)
+2026-12-25T12:21:23Z  rf seed 7 done (83 s)
+
+N1b SUMMARY. Table 5 rebuilt: percent bias against the realised mean, realistic regime (N=40000, 8 seeds, data seeds 3000 to 3007)
+  learner                     clearance IPW      clearance AIPW     design [min, max]                | printed            | probabilities clipped: clearance, post-clearance
+  Gradient boosting (HGB)      -52.80 (+/- 2.2)   -49.96 (+/- 4.5)   +2.64 (+/- 2.3) [ -2.6,  +6.3]  |  -52.8  -50.0   +2.6 | 0.000, 0.000
+  Random forest                -75.45 (+/- 2.1)   -57.90 (+/- 3.5)   -1.82 (+/- 3.1) [ -9.7,  +7.0]  |  -75.5  -57.9   -1.8 | 0.156, 0.001
+  Logistic and ridge           -55.44 (+/- 1.8)   -63.19 (+/- 2.7)  +18.75 (+/- 4.0) [ +9.8, +27.0]  |  -55.4  -63.2  +18.7 | 0.000, 0.000
+  cells equal to the printed table at one decimal: 9 of 9
+2026-12-25T12:21:23Z  N1b end. total wall 665 s
+2026-12-25T12:21:26Z  N1b (Table 5) start (API cost 0; spend cap 0.00 USD). Settings: {"calibration": {"cv": 5, "method": "sigmoid"}, "hgb": {"max_iter": 120, "random_state": 0}, "logistic": {"max_iter": 1000}, "rf": {"n_estimators": 200, "n_jobs": -1, "random_state": 0}, "ridge": {}}
+2026-12-25T12:26:05Z  rf_cal seed 0 done (279 s)
+2026-12-25T12:30:40Z  rf_cal seed 1 done (275 s)
+2026-12-25T12:35:05Z  rf_cal seed 2 done (265 s)
+2026-12-25T12:39:42Z  rf_cal seed 3 done (278 s)
+2026-12-25T12:44:27Z  rf_cal seed 4 done (285 s)
+2026-12-25T12:49:01Z  rf_cal seed 5 done (274 s)
+2026-12-25T12:54:04Z  rf_cal seed 6 done (303 s)
+2026-12-25T12:59:24Z  rf_cal seed 7 done (321 s)
+
+N1b SUMMARY. Table 5 rebuilt: percent bias against the realised mean, realistic regime (N=40000, 8 seeds, data seeds 3000 to 3007)
+  learner                     clearance IPW      clearance AIPW     design [min, max]                | printed            | probabilities clipped: clearance, post-clearance
+  Gradient boosting (HGB)      -52.80 (+/- 2.2)   -49.96 (+/- 4.5)   +2.64 (+/- 2.3) [ -2.6,  +6.3]  |  -52.8  -50.0   +2.6 | 0.000, 0.000
+  Random forest                -75.45 (+/- 2.1)   -57.90 (+/- 3.5)   -1.82 (+/- 3.1) [ -9.7,  +7.0]  |  -75.5  -57.9   -1.8 | 0.156, 0.001
+  Random forest, calibrated    -42.16 (+/- 2.6)   -54.82 (+/- 2.2)   -0.90 (+/- 2.3) [ -7.0,  +3.3]  |  -42.2  -54.6   -0.6 | 0.000, 0.000
+  Logistic and ridge           -55.44 (+/- 1.8)   -63.19 (+/- 2.7)  +18.75 (+/- 4.0) [ +9.8, +27.0]  |  -55.4  -63.2  +18.7 | 0.000, 0.000
+  cells equal to the printed table at one decimal: 10 of 12
+2026-12-25T12:59:24Z  N1b end. total wall 2278 s
+2026-12-25T13:35:31Z  N1b (Table 5) start (API cost 0; spend cap 0.00 USD). Settings: {"calibration": {"cv": 3, "method": "sigmoid"}, "hgb": {"max_iter": 120, "random_state": 0}, "logistic": {"max_iter": 1000}, "rf": {"n_estimators": 200, "n_jobs": -1, "random_state": 0}, "ridge": {}}
+2026-12-25T13:36:56Z  rf seed 0 done (85 s)
+2026-12-25T13:38:21Z  rf seed 1 done (85 s)
+2026-12-25T13:39:44Z  rf seed 2 done (83 s)
+2026-12-25T13:41:09Z  rf seed 3 done (85 s)
+2026-12-25T13:42:34Z  rf seed 4 done (85 s)
+2026-12-25T13:43:55Z  rf seed 5 done (80 s)
+2026-12-25T13:45:14Z  rf seed 6 done (80 s)
+2026-12-25T13:46:39Z  rf seed 7 done (84 s)
+2026-12-25T13:49:10Z  rf_cal seed 0 done (152 s)
+2026-12-25T13:51:51Z  rf_cal seed 1 done (161 s)
+2026-12-25T13:54:47Z  rf_cal seed 2 done (176 s)
+2026-12-25T13:57:46Z  rf_cal seed 3 done (179 s)
+2026-12-25T14:00:40Z  rf_cal seed 4 done (174 s)
+2026-12-25T14:03:36Z  rf_cal seed 5 done (176 s)
+2026-12-25T14:06:32Z  rf_cal seed 6 done (175 s)
+2026-12-25T14:09:14Z  rf_cal seed 7 done (162 s)
+
+N1b SUMMARY. Table 5 rebuilt: percent bias against the realised mean, realistic regime (N=40000, 8 seeds, data seeds 3000 to 3007)
+  learner                     clearance IPW      clearance AIPW     design [min, max]                | printed            | probabilities clipped: clearance, post-clearance
+  Gradient boosting (HGB)      -52.80 (+/- 2.2)   -49.96 (+/- 4.5)   +2.64 (+/- 2.3) [ -2.6,  +6.3]  |  -52.8  -50.0   +2.6 | 0.000, 0.000
+  Random forest                -75.45 (+/- 2.1)   -57.90 (+/- 3.5)   -1.82 (+/- 3.1) [ -9.7,  +7.0]  |  -75.5  -57.9   -1.8 | 0.156, 0.001
+  Random forest, calibrated    -42.24 (+/- 2.6)   -54.58 (+/- 2.2)   -0.55 (+/- 2.3) [ -6.8,  +3.8]  |  -42.2  -54.6   -0.6 | 0.000, 0.000
+  Logistic and ridge           -55.44 (+/- 1.8)   -63.19 (+/- 2.7)  +18.75 (+/- 4.0) [ +9.8, +27.0]  |  -55.4  -63.2  +18.7 | 0.000, 0.000
+  cells equal to the printed table at one decimal: 12 of 12
+2026-12-25T14:09:14Z  N1b end. total wall 2023 s

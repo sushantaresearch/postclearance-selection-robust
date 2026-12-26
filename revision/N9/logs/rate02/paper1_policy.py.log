@@ -1,0 +1,15 @@
+[variant] post-clearance audit intercept AP=-4.412
+==== POLICY VALUE  N=60000  SEEDS=50 ====
+  [REALISTIC ] clearance cap 44.6%  design cap 55.1%  uplift(MoR) +25.3+/-5.0  uplift(RoM) +23.4
+  [BENIGN    ] clearance cap 55.6%  design cap 54.8%  uplift(MoR)  -0.8+/-5.3  uplift(RoM)  -1.4
+BUDGET SWEEP (REALISTIC, mean-of-ratios uplift):
+  top- 1%  uplift +27.7+/-8.2
+  top- 2%  uplift +27.7+/-5.8
+  top- 5%  uplift +25.3+/-5.0
+  top-10%  uplift +21.3+/-3.9
+  top-20%  uplift +16.7+/-3.6
+D. INSPECTED-ONLY EVALUATION BIAS (field-minus-oracle, top-5%): naive +0.6+/-2.4 pts   selection-robust -12.2+/-2.3 pts
+DONE
+
+[wall_time_seconds: 352.8]
+[return_code: 0]

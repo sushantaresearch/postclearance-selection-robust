@@ -1,0 +1,35 @@
+{
+ "made": "2026-12-25T10:23:17.418273+00:00",
+ "python": "3.12.13",
+ "executable_name": "python",
+ "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+ "cpus": 2,
+ "environment_id": "pinned environment, cloud workspace, OMP_NUM_THREADS=2",
+ "repo": "https://github.com/sushantaresearch/postclearance-selection-robust",
+ "commit_sha": "c7950afc7dd43036ffbf81a1ddd5ef768401f481",
+ "threads_env": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": null,
+  "MKL_NUM_THREADS": null
+ },
+ "packages": {
+  "numpy": "2.0.2",
+  "sklearn": "1.6.1",
+  "scipy": "1.18.1",
+  "matplotlib": "3.10.8",
+  "joblib": "1.6.0",
+  "threadpoolctl": "3.8.0"
+ },
+ "script_sha256": {
+  "paper1_backbone.py": "9550d10425b0782286b85635db2fe5aea9dbb8245c8ba1e28dfa435c4b7b38ac",
+  "paper1_policy.py": "3458ae21860df47975c28c2bd2b124ed6bef23691dc8a2672365529f3162b457",
+  "paper1_coverage.py": "1a4efd990b84aa716818376a7541f06288a638cbf9d316746d4117835038d9d3",
+  "paper1_prop6_verify.py": "67848f0908c5030e041d22890bb81c0f3510ec28f4364e5cb97f324d76d5b436",
+  "paper1_bandsize.py": "ca0612c5018f218a21f807915211493e3ea977a4cc2e6dbf4f55de4182eac1e5",
+  "paper1_consistency.py": "91df1360ddbc074b256e66ffb50da737e34f42b091e885bb694eb443f20b2655",
+  "paper1_ignorability.py": "fd2dcea22a53a1085b0590df71c76fdfa5fbf9e3aec1fa1c74750d5812897417",
+  "paper1_attribution.py": "4f5840ef1202055cb5a31fccfba5e6e5e443c447129b818f24ecae3774d48153",
+  "paper1_adverse_grid.py": "0644b18bfc7ae11f337a311acf8fd623c913c586775059e30e836553043b3a32",
+  "paper1_repro_diff.py (June checking script)": "88f80859297653313d6c3f29fb78725b77f460f176db9aaa20297092e19ce6c2"
+ }
+}

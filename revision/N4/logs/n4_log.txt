@@ -1,0 +1,36 @@
+2026-12-25T11:24:38Z  N4 start (API cost 0; spend cap 0.00 USD)
+reference sample: 4000000 draws (seeds 700000 to 700003). Archived population values on it: prevalence 0.03128, clearance inspection rate 0.12590, post-clearance audit rate 0.29615
+form archived    a_f -5.600  a_c -2.600  a_p -1.200  (re-solved: none)  implied prevalence 0.03128  inspection 0.12590  audit 0.29615
+form probit      a_f -5.456  a_c -2.600  a_p -1.200  (re-solved: a_f)  implied prevalence 0.03129  inspection 0.12590  audit 0.29615
+form interaction a_f -5.910  a_c -2.600  a_p -1.200  (re-solved: a_f)  implied prevalence 0.03128  inspection 0.12590  audit 0.29615
+form correlated  a_f -6.269  a_c -2.530  a_p -1.259  (re-solved: a_f, a_c, a_p)  implied prevalence 0.03129  inspection 0.12592  audit 0.29619
+form heavytail   a_f -5.600  a_c -2.600  a_p -1.200  (re-solved: none)  implied prevalence 0.03128  inspection 0.12590  audit 0.29615
+2026-12-25T11:26:18Z  form archived done (elapsed 100 s)
+2026-12-25T11:27:34Z  form probit done (elapsed 176 s)
+2026-12-25T11:28:47Z  form interaction done (elapsed 249 s)
+2026-12-25T11:30:07Z  form correlated done (elapsed 328 s)
+2026-12-25T11:31:25Z  form heavytail done (elapsed 407 s)
+
+N4 SUMMARY (realistic regime, 12 seeds per form; +/- is 1.96 x SD / sqrt(seeds))
+Operating points (means over seeds, N=60000)
+  form         prevalence%  inspection%  hit%   audit%  band share%  band duty share%  cap binds% of fraud cases  Gini
+  archived       3.12        12.61      4.97   29.61    22.97         71.0              1.20                   0.604
+  probit         3.13        12.61      5.09   29.61    22.97         71.9              1.28                   0.591
+  interaction    3.13        12.61      5.77   29.61    22.97         66.0              1.14                   0.591
+  correlated     3.12        12.64      4.65   29.62    22.86         77.2              1.74                   0.571
+  heavytail      3.12        12.59      5.03   29.63    22.97         70.4              1.24                   0.586
+Estimator bias, percent of the realised mean
+  form         naive    clearance IPW  clearance AIPW  design mean+/-hw [min, max]      SE%   95% cover  Gamma* median [min-max]  Manski lower%
+  archived       +20.0    -50.7          -52.2          +2.1 +/-  1.4 [ -1.5,  +6.3]    5.2   12/12     1.65 [1.55-1.85]         -28.9
+  probit         +21.2    -51.4          -53.6          +1.4 +/-  1.3 [ -3.0,  +5.2]    5.0   12/12     1.65 [1.55-1.90]         -28.4
+  interaction    +42.2    -45.9          -47.4          +1.6 +/-  1.2 [ -1.2,  +5.7]    4.9   12/12     1.60 [1.42-1.70]         -26.6
+  correlated     +14.4    -64.0          -60.7          +0.4 +/-  1.2 [ -2.8,  +3.9]    4.4   12/12     2.15 [1.95-2.40]         -24.2
+  heavytail      +22.2    -49.4          -51.1          -0.1 +/-  1.9 [ -6.7,  +7.6]    5.1   12/12     1.67 [1.48-1.80]         -29.8
+Targeting (top 5%) and conformal coverage (nominal 90%)
+  form         clearance cap%  design cap%  uplift% mean+/-hw [min, max]     band cover% / outside% (within strata)   marginal clearance: all% / band%
+  archived        44.1          60.0       +38.3 +/-  9.6 [ +11.3,  +63.6]    93.3 /  94.6                            93.4 /  84.9
+  probit          44.1          62.6       +44.2 +/- 10.7 [ +16.8,  +88.5]    93.4 /  94.5                            93.4 /  84.6
+  interaction     53.7          67.3       +26.0 +/-  5.0 [ +10.4,  +45.3]    93.6 /  94.7                            94.0 /  86.8
+  correlated      48.5          63.8       +32.6 +/-  7.4 [ +12.0,  +60.6]    92.8 /  95.8                            93.4 /  82.0
+  heavytail       44.0          59.8       +36.7 +/-  5.7 [ +21.5,  +60.1]    93.0 /  94.2                            92.9 /  83.6
+2026-12-25T11:31:25Z  N4 end. total wall 407 s

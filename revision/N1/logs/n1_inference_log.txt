@@ -1,0 +1,12 @@
+2026-12-25T11:44:03Z  N1c (30-seed inference check) start, seed base 7000 (API cost 0; spend cap 0.00 USD)
+2026-12-25T11:45:27Z  regime Benign done (elapsed 84 s)
+2026-12-25T11:46:52Z  regime Confounded done (elapsed 170 s)
+2026-12-25T11:48:19Z  regime Realistic done (elapsed 256 s)
+
+N1c SUMMARY. Design estimator, N=40000, 30 replicates (data seeds 7000 to 7029, fold seed i)
+  regime      E[R] population  mean SE   SD of estimates  SD of errors   ratio A   ratio B   printed ratio   cover realised mean 90% / 95%   cover population mean 90% / 95%
+  Benign      0.08956          0.01039   0.00953          0.00613        1.091     1.694     1.09            30/30 / 30/30                   28/30 / 29/30
+  Confounded  0.11080          0.01137   0.01092          0.00732        1.041     1.554     1.04            30/30 / 30/30                   27/30 / 30/30
+  Realistic   0.29773          0.01937   0.01833          0.01132        1.057     1.711     1.06            30/30 / 30/30                   28/30 / 29/30
+  ratio A = mean standard error / SD of the estimates; ratio B = mean standard error / SD of (estimate - realised mean).
+2026-12-25T11:48:19Z  N1c end. total wall 256 s

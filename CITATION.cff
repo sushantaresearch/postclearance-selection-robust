@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this package."
+title: "Protecting Customs Revenue with Scarce Audit Capacity: Selection-Robust Targeting of Post-Clearance Undervaluation under Label Bias: Reproducibility Package"
+type: software
+version: 1.1.0
+authors:
+  - family-names: Paul
+    given-names: Sushanta
+    orcid: "https://orcid.org/0009-0007-8071-6971"
+doi: 10.5281/zenodo.25637570
+license: MIT
+repository-code: "https://github.com/sushantaresearch/postclearance-selection-robust"

@@ -1,0 +1,17 @@
+2026-12-25T18:45:14Z  N16 start (API cost 0)
+A rate 29.6 | absolute residual: band 90.61 -> 90.63, outside 89.94 -> 89.95, half-width band 3.09 -> 3.11, outside 0.50 -> 0.51, infinite band 0.00% | adaptive: band 94.59 -> 94.59, outside 96.30 -> 96.30 | one interval: band 78.90 -> 78.93, all 90.32 -> 90.34
+A rate    5 | absolute residual: band 89.99 -> 90.33, outside 88.93 -> 89.14, half-width band 3.12 -> 3.35, outside 0.89 -> 0.90, infinite band 0.00% | adaptive: band 91.12 -> 91.41, outside 92.40 -> 92.76 | one interval: band 80.48 -> 80.65, all 89.99 -> 90.12
+A rate    2 | absolute residual: band 89.98 -> 90.85, outside 87.54 -> 88.82, half-width band 3.58 -> 4.05, outside 1.64 -> 1.73, infinite band 0.02% | adaptive: band 93.58 -> 93.97, outside 94.00 -> 94.32 | one interval: band 82.37 -> 82.70, all 89.27 -> 89.99
+2026-12-25T18:46:44Z B A neutral rate 0.296 | band 89.87 -> 89.89, outside 89.94 -> 89.96 | fixed-file standard error: 0.84 and 0.83 of the other; covers 11 and 11 of 12 (before 11 and 11)
+2026-12-25T18:47:57Z B A neutral rate 0.050 | band 89.47 -> 89.63, outside 89.94 -> 90.06 | fixed-file standard error: 0.98 and 0.98 of the other; covers 12 and 10 of 12 (before 12 and 10)
+2026-12-25T18:48:51Z B A rich    rate 0.296 | band 90.12 -> 90.13, outside 89.97 -> 89.98 | fixed-file standard error: 0.84 and 0.84 of the other; covers 11 and 11 of 12 (before 12 and 11)
+2026-12-25T18:50:23Z B A rich    rate 0.050 | band 89.89 -> 90.04, outside 89.58 -> 89.68 | fixed-file standard error: 0.98 and 0.98 of the other; covers 10 and 10 of 12 (before 10 and 10)
+2026-12-25T18:51:23Z B A chapter rate 0.296 | band 90.08 -> 90.10, outside 89.95 -> 89.96 | fixed-file standard error: 0.80 and 0.80 of the other; covers 10 and 11 of 12 (before 11 and 11)
+2026-12-25T18:52:56Z B A chapter rate 0.050 | band 89.29 -> 89.56, outside 89.12 -> 89.33 | fixed-file standard error: 0.98 and 0.97 of the other; covers 11 and 10 of 12 (before 11 and 10)
+2026-12-25T18:54:16Z B B neutral rate 0.296 | band 89.99 -> 90.07, outside 89.53 -> 89.56 | fixed-file standard error: 0.86 and 0.87 of the other; covers 12 and 12 of 12 (before 12 and 12)
+2026-12-25T18:55:38Z B B neutral rate 0.050 | band 89.14 -> 89.41, outside 88.53 -> 88.89 | fixed-file standard error: 0.98 and 0.99 of the other; covers 11 and 11 of 12 (before 11 and 11)
+2026-12-25T18:57:15Z B B rich    rate 0.296 | band 90.27 -> 90.30, outside 89.76 -> 89.82 | fixed-file standard error: 0.86 and 0.86 of the other; covers 12 and 12 of 12 (before 12 and 12)
+2026-12-25T18:58:17Z B B rich    rate 0.050 | band 88.11 -> 88.46, outside 89.20 -> 89.54 | fixed-file standard error: 0.98 and 0.98 of the other; covers 12 and 12 of 12 (before 12 and 12)
+2026-12-25T18:59:32Z B B chapter rate 0.296 | band 89.67 -> 89.80, outside 89.68 -> 89.75 | fixed-file standard error: 0.86 and 0.87 of the other; covers 12 and 12 of 12 (before 12 and 12)
+2026-12-25T19:00:45Z B B chapter rate 0.050 | band 89.51 -> 89.74, outside 89.06 -> 89.36 | fixed-file standard error: 0.99 and 0.99 of the other; covers 12 and 12 of 12 (before 12 and 12)
+2026-12-25T19:00:45Z  N16 end. wall 930 s

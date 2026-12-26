@@ -1,24 +1,11 @@
 {
-  "title": "Selection-Robust Targeting of Post-Clearance Undervaluation Audits: reproducibility package",
+  "title": "Protecting Customs Revenue with Scarce Audit Capacity: Selection-Robust Targeting of Post-Clearance Undervaluation under Label Bias: Reproducibility Package",
   "upload_type": "software",
-  "description": "Code that reproduces every figure, table, and proposition check in the paper 'Selection-Robust Targeting of Post-Clearance Undervaluation Audits: Correcting for Inspection-Induced Label Bias'. Three self-contained scripts (numpy and scikit-learn, CPU only): (1) paper1_backbone.py reproduces the operating points, the identification ladder, the held-out policy uplift, and the inspected-only evaluation bias; (2) paper1_prop6_verify.py numerically confirms the minimum-audit-allocation rule (Proposition 6); (3) paper1_adverse_grid.py reproduces the adverse-DGP band-intensity sweep showing the policy uplift is a monotone function of the duty mass hidden in the structural blind band. Library versions are pinned for exact reproducibility. A fourth script, paper1_consistency.py, confirms the finite-sample consistency and interval coverage of the design estimator across sample sizes (root-n rate). A fifth script, paper1_bandsize.py, sweeps the blind band's size to show the policy gain is robust across band extents.",
-  "creators": [
-    {
-      "name": "Paul, Sushanta",
-      "orcid": "0009-0007-8071-6971"
-    }
-  ],
+  "version": "v1.1.0",
+  "description": "<p>Reproducibility package for the paper \"Protecting Customs Revenue with Scarce Audit Capacity: Selection-Robust Targeting of Post-Clearance Undervaluation under Label Bias\". Python, CPU only.</p><p>Version 1.1.0 adds the scripts, results and logs of the analyses of the revised paper: lower audit rates, sample size with estimated and known audit probabilities, settings of the simulation, eight audit cycles, sharp sensitivity intervals, the conformal layer, and a test on two public files of synthetic customs declarations made by others (not redistributed; addresses and checksums are given). It also adds rebuilt scripts for three results that version 1.0.2 did not contain, a seeded allocation check, and the scripts that draw the figures. The nine scripts of version 1.0.2 are unchanged.</p><p>All other data are simulated. No administrative, confidential or personal data are used. Code: MIT License. Results files: CC BY 4.0.</p>",
+  "creators": [{"name": "Paul, Sushanta", "orcid": "0009-0007-8071-6971", "affiliation": "National Board of Revenue, Bangladesh"}],
   "license": "MIT",
   "access_right": "open",
-  "keywords": [
-    "customs audit targeting",
-    "selective labels",
-    "post-clearance audit",
-    "doubly robust estimation",
-    "conformal prediction",
-    "policy learning",
-    "public revenue",
-    "trade misinvoicing",
-    "trustworthy AI"
-  ]
+  "keywords": ["customs audit targeting", "selective labels", "post-clearance audit", "doubly robust estimation", "conformal prediction", "policy learning", "public revenue", "sensitivity analysis"],
+  "related_identifiers": [{"identifier": "10.5281/zenodo.20945046", "relation": "isNewVersionOf", "scheme": "doi"}, {"identifier": "https://github.com/sushantaresearch/postclearance-selection-robust", "relation": "isSupplementedBy", "scheme": "url"}]
 }

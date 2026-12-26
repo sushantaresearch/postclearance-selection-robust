@@ -1,0 +1,18 @@
+==== (1) MANSKI LOWER BOUND (realistic regime, % of true recoverable duty) ====
+  observed-arm coverage = clearance OR post-clearance
+  Manski lower bound = 71.6% +/- 1.0% of the true value
+  (manuscript states about 71%)
+
+==== (2) FEATURE ATTRIBUTION (Stage-1 duty-scoring model, realistic regime) ====
+  audited rows used = 17696  (train 10617 / test 7079)
+  held-out R^2 = 0.143
+  permutation importance (drop in R^2 when feature is shuffled):
+    Valuation anomaly     0.2872 +/- 0.0172
+    Tariff line (HS)      0.1101 +/- 0.0148
+    Importer history      0.0482 +/- 0.0111
+
+  saved fig5_feature_attribution.pdf
+DONE
+
+[wall_time_seconds: 13.6]
+[return_code: 0]

@@ -1,0 +1,29 @@
+part,setting,quantity,value
+A,archived,outside.share_below_1pct,5.718062233e-08
+A,archived,outside.mean_inverse,5.075526741
+A,archived,outside.share_below_clip,2.495771985e-19
+A,archived,band.share_below_1pct,3.347368562e-12
+A,archived,band.mean_inverse,2.4993025
+A,archived,band.share_below_clip,5.675181041e-26
+A,rate05,outside.share_below_1pct,0.03561611404
+A,rate05,outside.mean_inverse,39.28277285
+A,rate05,outside.share_below_clip,3.078831078e-08
+A,rate05,band.share_below_1pct,0.0003817045541
+A,rate05,band.mean_inverse,15.08344508
+A,rate05,band.share_below_clip,1.519605388e-12
+A,rate02,outside.share_below_1pct,0.3874447443
+A,rate02,outside.mean_inverse,102.1900063
+A,rate02,outside.share_below_clip,4.886645493e-05
+A,rate02,band.share_below_1pct,0.03232122857
+A,rate02,band.mean_inverse,38.22572297
+A,rate02,band.share_below_clip,2.409129857e-08
+B,all audits calibrate,b_conf,0.001380813953
+B,30 percent calibrate,b_conf,0.004602713178
+B,all audits calibrate,b_conf_with_margin_95,0.01181424822
+B,30 percent calibrate,b_conf_with_margin_95,0.03938082741
+C,"N=5000, rate 0.05",chance_of_20_or_fewer_in_training_fold,9.933235227e-62
+C,"N=5000, rate 0.02",chance_of_20_or_fewer_in_training_fold,7.16627704e-16
+C,"N=10000, rate 0.05",chance_of_20_or_fewer_in_training_fold,7.947947587e-145
+C,"N=10000, rate 0.02",chance_of_20_or_fewer_in_training_fold,5.327381253e-45
+C,"N=60000, rate 0.05",chance_of_20_or_fewer_in_training_fold,0
+C,"N=60000, rate 0.02",chance_of_20_or_fewer_in_training_fold,0

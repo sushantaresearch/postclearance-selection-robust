@@ -1,0 +1,63 @@
+PART A  SELECTION-VALID CONFORMAL COVERAGE  (N=40000/8, nominal 90%)
+  strategy                                      marginal%  cover|cold%  cover|noncold%  #cold cal
+  marginal, clearance arm                            93.4         84.8            96.0          -
+  marginal, post-clearance arm (wtd 1/e_pca)         90.3         78.9            93.7          -
+  Mondrian, post-clearance arm                       94.3         93.6            94.6       1266
+  Mondrian, clearance arm                            74.1          0.0            96.0          0
+  Reads: marginal interval covers the blind (cold) band at only ~79%;
+  Mondrian on the post-clearance arm restores ~94% on both strata;
+  the clearance arm has 0 band calibration points (no defined band interval),
+  and its marginal coverage falls to ~74%.
+
+PART B  CQR-MONDRIAN ADAPTIVE INTERVALS  (N=40000/6, nominal 90%)
+  coverage|cold 94.6%   coverage|noncold 96.3%   marginal 95.9%   median width 0.00
+  CONFORMAL ABSTENTION / RISK-COVERAGE (abstain on widest CQR intervals; defer to human audit)
+  auto-decided %  MAE on auto-decided  duty% in deferred set
+            100%                0.559                   0.0%
+             90%                0.207                  76.7%
+             80%                0.143                  87.9%
+             70%                0.115                  92.0%
+             60%                0.100                  94.4%
+             50%                0.091                  96.0%
+  Reads: deferring the widest ~10% of declarations concentrates ~76-77% of
+  recoverable duty in the deferred set; deferring ~30% raises it to ~92%.
+
+PART C  STRESS 1  post-clearance overlap on the blind band failing  (N=20000/6, nominal 90%)
+  cold_pca lowers post-clearance audit prob on the blind band toward 0 (overlap failing)
+  cold_pca p5 e_pca|cold  AIPW bias%  AIPW SD% cold-cover% #cold cal
+       1.0        0.2228        -0.2       6.1        93.0       639
+       0.0        0.0954        -0.1       7.8        93.6       338
+      -1.0        0.0373         1.1       6.7        94.3       152
+      -2.0        0.0141        15.8      14.3        94.4        58
+      -3.0        0.0052        32.7      38.1        94.0        20
+      -4.0        0.0019        48.2      70.8        89.5         8
+  Reads: as the band calibration set collapses from hundreds toward single digits,
+  the point estimate's bias explodes while cold-band coverage holds near nominal.
+
+PART D  STRESS 2  small-sample usability  (8 seeds, nominal 90%)
+        N  AIPW bias%  AIPW SD% cold-cover% #cold cal uplift% (rel)
+     2000       -37.2      94.7        92.7        65         222.8
+     5000       -11.5      15.3        92.3       160          86.2
+    10000        -4.2       9.4        93.9       310          18.9
+    20000         2.0       6.6        92.7       638          36.2
+    40000        -0.6       3.0        93.3      1275          35.2
+  Reads: the point estimate is unusable at N=2000 (large bias and SD) while
+  cold-band coverage stays near nominal at every N; intervals widen, not break.
+
+PART E  STRESS 3  noisy Mondrian stratification  (N=40000/6, nominal 90%)
+  agency mislabels band membership for fraction rho; coverage evaluated on the TRUE blind band
+     rho cover|TRUEcold% cover|noncold%  marginal%
+    0.00            93.4           94.5       94.2
+    0.05            92.5           94.9       94.3
+    0.10            91.5           95.3       94.4
+    0.20            89.7           96.0       94.5
+    0.40            87.7           96.9       94.8
+  Reads: coverage on the true blind band holds within sampling noise of nominal
+  through mislabeling of one fifth of the band; gross misidentification degrades it.
+
+Done. PART A reproduces the coverage-by-stratum figure; PART B the risk-coverage
+figure and abstention numbers; PARTS C-E the uncertainty-layer stress results
+(overlap collapse, small sample, label noise) reported in the robustness section.
+
+[wall_time_seconds: 252.8]
+[return_code: 0]

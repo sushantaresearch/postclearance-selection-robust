@@ -1,0 +1,4 @@
+2026-12-25T18:42:33Z  N14 start, parts F (API cost 0)
+2026-12-25T19:33:35Z  N14 start, parts F (API cost 0)
+F cases 120, earlier crossing 0 {}, other end misses 0
+2026-12-25T19:33:35Z  N14 end. wall 0 s

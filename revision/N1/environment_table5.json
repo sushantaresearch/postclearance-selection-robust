@@ -1,0 +1,44 @@
+{
+ "made_utc": "2026-12-25T13:35:30.833451+00:00",
+ "python": "3.12.13",
+ "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+ "cpus": 2,
+ "threads_env": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": null,
+  "MKL_NUM_THREADS": null
+ },
+ "packages": {
+  "numpy": "2.0.2",
+  "sklearn": "1.6.1",
+  "scipy": "1.18.1",
+  "matplotlib": "3.10.8",
+  "joblib": "1.6.0",
+  "threadpoolctl": "3.8.0"
+ },
+ "archived_commit": "c7950afc7dd43036ffbf81a1ddd5ef768401f481",
+ "api_cost_usd": 0.0,
+ "api_spend_cap_usd": 0.0,
+ "script": "n1_table5_nuisance_learners.py",
+ "script_sha256": "9d53a685716699a757eb892c55d6905d1165d43e0deeb87ab08053ff48cea7a6",
+ "lib_sha256": "bacfba23ca1e5743bde50a4cb96ca70d43c2ccf4a5a3ed5190798397eca8dff7",
+ "settings": {
+  "hgb": {
+   "max_iter": 120,
+   "random_state": 0
+  },
+  "rf": {
+   "n_estimators": 200,
+   "random_state": 0,
+   "n_jobs": -1
+  },
+  "calibration": {
+   "method": "sigmoid",
+   "cv": 3
+  },
+  "logistic": {
+   "max_iter": 1000
+  },
+  "ridge": {}
+ }
+}

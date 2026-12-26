@@ -1,0 +1,14 @@
+=== ADVERSE-DGP GRID (N=60000 SEEDS=12, top-5%) ===
+BENIGN (no structural blind spot): band-duty  0.0%  clearance 54.5%  design 55.7%  uplift  +2.3%
+
+ lambda  band-duty-share  clearance_cap  design_cap   uplift
+  0.00      22.6%           53.6%         54.0%       +1.0%
+  0.25      34.4%           52.4%         53.3%       +2.2%
+  0.50      46.5%           51.3%         55.6%       +9.1%
+  0.75      59.5%           48.3%         57.7%      +20.9%
+  1.00      70.5%           44.1%         60.0%      +38.3%  <- locked REALISTIC
+  1.25      79.5%           39.9%         62.3%      +59.6%
+  1.50      85.7%           35.2%         64.5%      +88.2%
+
+[wall_time_seconds: 92.9]
+[return_code: 0]

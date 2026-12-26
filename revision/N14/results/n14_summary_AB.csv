@@ -1,0 +1,45 @@
+part,setting,quantity,value
+A,29.6,plain_band,90.60761286
+A,29.6,exact_band,90.63487371
+A,29.6,infinite_band,0
+A,29.6,half_plain_band,3.087004125
+A,29.6,half_exact_band,3.107093688
+A,29.6,plain_out,89.93597119
+A,29.6,exact_out,89.94812571
+A,29.6,infinite_out,0
+A,29.6,half_plain_out,0.5045888212
+A,29.6,half_exact_out,0.5073291461
+A,5,plain_band,89.98821951
+A,5,exact_band,90.32625441
+A,5,infinite_band,0
+A,5,half_plain_band,3.124788405
+A,5,half_exact_band,3.347817003
+A,5,plain_out,88.93255504
+A,5,exact_out,89.14048804
+A,5,infinite_out,0
+A,5,half_plain_out,0.8851988131
+A,5,half_exact_out,0.8959051436
+A,2,plain_band,89.97861933
+A,2,exact_band,90.85247177
+A,2,infinite_band,0.02320795289
+A,2,half_plain_band,3.582456458
+A,2,half_exact_band,4.053187467
+A,2,plain_out,87.54027092
+A,2,exact_out,88.81960555
+A,2,infinite_out,0.004030743906
+A,2,half_plain_out,1.644002991
+A,2,half_exact_out,1.727613506
+B,50 seeds,clr_field,44.15077365
+B,50 seeds,clr_reranked,44.78739937
+B,50 seeds,clr_fixed,58.27089195
+B,50 seeds,des_field,60.73313572
+B,50 seeds,des_reranked,44.57069742
+B,50 seeds,des_fixed,48.94133802
+B,50 seeds,clr_reranked_minus_field,0.6366257154
+B,50 seeds,clr_reranked_minus_field_hw,2.385565454
+B,50 seeds,clr_fixed_minus_field,14.1201183
+B,50 seeds,clr_fixed_minus_field_hw,2.45322763
+B,50 seeds,des_reranked_minus_field,-16.1624383
+B,50 seeds,des_reranked_minus_field_hw,1.753740881
+B,50 seeds,des_fixed_minus_field,-11.7917977
+B,50 seeds,des_fixed_minus_field_hw,1.883173226

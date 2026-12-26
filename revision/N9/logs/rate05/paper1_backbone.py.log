@@ -1,0 +1,24 @@
+[variant] post-clearance audit intercept AP=-3.44
+==== CALIBRATED BACKBONE  N=60000 SEEDS=12 ====
+A. prevalence 3.1%  inspection 12.5%  hit 5.1%  Gini|R>0 0.604  cold-duty-share 71%
+B. ESTIMATION BIAS + IDENTIFICATION LADDER (% vs true E[R])
+  [BENIGN       ] naive +198.1+/-9.4  IPW_clr   +5.8+/-3.3  AIPW_clr   -0.2+/-3.0
+                  delayed-plugin  +18.0+/-8.0  PCA-AIPW(design)   -2.4+/-10.9  blind-anchor   -3.3+/-8.2
+                  MSM Gamma*_oracle 1.04[1.02-1.14]  covers truth @G=2.0 12/12
+                  Manski floor -51% ceiling +70936% (ceiling vacuous; covers 12/12)
+  [CONFOUND-ONLY] naive +221.6+/-8.2  IPW_clr  +35.8+/-3.2  AIPW_clr  +30.4+/-3.1
+                  delayed-plugin  +22.3+/-7.1  PCA-AIPW(design)   -7.5+/-8.9  blind-anchor   -1.8+/-7.4
+                  MSM Gamma*_oracle 1.26[1.18-1.30]  covers truth @G=2.0 12/12
+                  Manski floor -43% ceiling +57630% (ceiling vacuous; covers 12/12)
+  [REALISTIC    ] naive  +20.0+/-6.0  IPW_clr  -50.7+/-2.6  AIPW_clr  -52.2+/-5.4
+                  delayed-plugin   +7.3+/-4.8  PCA-AIPW(design)   +0.5+/-4.6  blind-anchor   -4.8+/-3.7
+                  MSM Gamma*_oracle 1.65[1.55-1.85]  covers truth @G=2.0 12/12
+                  Manski floor -68% ceiling +22287% (ceiling vacuous; covers 12/12)
+C. HELD-OUT POLICY UPLIFT (50/50 disjoint, top-5%)
+  [BENIGN    ] clearance cap@5% 54.5%   PCA-design cap 56.9%   uplift  +4.5+/-6.9
+  [REALISTIC ] clearance cap@5% 44.1%   PCA-design cap 56.6%   uplift +30.3+/-9.1
+D. INSPECTED-ONLY CAPTURE-EVAL BIAS (FIELD-minus-ORACLE, top-5%, REALISTIC): naive +2.7+/-5.3 pts  robust -11.5+/-4.6 pts
+DONE
+
+[wall_time_seconds: 331.1]
+[return_code: 0]

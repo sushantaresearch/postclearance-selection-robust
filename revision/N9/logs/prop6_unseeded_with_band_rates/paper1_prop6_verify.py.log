@@ -1,0 +1,41 @@
+[variant] extra band audit rates in PART 3: [0.0382, 0.0929, 0.4544]
+pi_B=0.229  n_B=13760  tau2=5.566  omega2=22.834  poolband=137601
+
+PART 1  variance scaling  sigma_B^2(b)=tau2+omega2/b   SE=sqrt(sigma_B^2/n_B)
+ b      emp_SE   pred_SE   ratio    bias
+  0.01   0.4029   0.4079   0.988  -0.0347
+  0.02   0.2777   0.2888   0.962  -0.0450
+  0.03   0.2210   0.2361   0.936  +0.0152
+  0.05   0.1824   0.1833   0.995  -0.0098
+  0.08   0.1434   0.1454   0.986  +0.0063
+  0.12   0.1189   0.1193   0.997  +0.0005
+  0.20   0.0924   0.0933   0.990  +0.0088
+  0.35   0.0713   0.0717   0.994  -0.0047
+  0.60   0.0566   0.0563   1.005  -0.0033
+  1.00   0.0499   0.0454   1.099  -0.0009
+
+PART 2  split-conformal on band (alpha=0.1, nominal 0.90)
+ b     n_cal  finite  emp_cov  overcov  1/(nc+1)  medwidth
+  0.01    139  True    0.901  +0.001   0.0071    5.504
+  0.02    273  True    0.900  -0.000   0.0037    5.471
+  0.03    413  True    0.899  -0.001   0.0024    5.230
+  0.05    691  True    0.900  -0.000   0.0014    5.258
+  0.08   1098  True    0.901  +0.001   0.0009    5.431
+  0.12   1657  True    0.901  +0.001   0.0006    5.505
+  0.20   2749  True    0.901  +0.001   0.0004    5.383
+  0.35   4811  True    0.899  -0.001   0.0002    5.302
+  0.60   8257  True    0.900  +0.000   0.0001    5.307
+
+PART 3  composite b* = max(b_prec,b_conf)   s_target=0.15, delta=0.05
+  precision floor sqrt(tau2/n_B)=0.0201  b_prec=0.0751  b_conf=0.0014  b*=0.0751  pi_B*b*=0.0172
+   b=0.0376: SE=0.2055 (FAIL)  overcov=+0.000 (OK)  both=False
+   b=0.0382: SE=0.2203 (FAIL)  overcov=+0.003 (OK)  both=False
+   b=0.0751: SE=0.1563 (FAIL)  overcov=+0.001 (OK)  both=False
+   b=0.0929: SE=0.1320 (OK)  overcov=+0.001 (OK)  both=True
+   b=0.1127: SE=0.1221 (OK)  overcov=+0.000 (OK)  both=True
+   b=0.1502: SE=0.1087 (OK)  overcov=+0.001 (OK)  both=True
+   b=0.4544: SE=0.0706 (OK)  overcov=+0.001 (OK)  both=True
+Expected: both OK for b>=b*, at least one FAIL below b*.
+
+[wall_time_seconds: 8.0]
+[return_code: 0]

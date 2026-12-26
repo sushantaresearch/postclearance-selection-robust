@@ -1,0 +1,77 @@
+{
+ "targets": {
+  "prevalence": 0.03128257761954696,
+  "inspection_rate": 0.1259044985409692,
+  "audit_rate": 0.2961512400599217
+ },
+ "forms": {
+  "archived": {
+   "kw": {
+    "a_f": -5.6,
+    "a_c": -2.6,
+    "a_p": -1.2
+   },
+   "resolved": [],
+   "prevalence": 0.03128257761954696,
+   "inspection_rate": 0.1259044985409692,
+   "audit_rate": 0.2961512400599217,
+   "band_share": 0.229317
+  },
+  "probit": {
+   "kw": {
+    "a_f": -5.456,
+    "a_c": -2.6,
+    "a_p": -1.2
+   },
+   "resolved": [
+    "a_f"
+   ],
+   "prevalence": 0.03128560077528087,
+   "inspection_rate": 0.1259044985409692,
+   "audit_rate": 0.2961512400599217,
+   "band_share": 0.229317
+  },
+  "interaction": {
+   "kw": {
+    "a_f": -5.91,
+    "a_c": -2.6,
+    "a_p": -1.2
+   },
+   "resolved": [
+    "a_f"
+   ],
+   "prevalence": 0.03127606880071637,
+   "inspection_rate": 0.1259044985409692,
+   "audit_rate": 0.2961512400599217,
+   "band_share": 0.229317
+  },
+  "correlated": {
+   "kw": {
+    "a_f": -6.269,
+    "a_c": -2.53,
+    "a_p": -1.259
+   },
+   "resolved": [
+    "a_f",
+    "a_c",
+    "a_p"
+   ],
+   "prevalence": 0.03129320102063755,
+   "inspection_rate": 0.1259155762419859,
+   "audit_rate": 0.296193401364786,
+   "band_share": 0.22931
+  },
+  "heavytail": {
+   "kw": {
+    "a_f": -5.6,
+    "a_c": -2.6,
+    "a_p": -1.2
+   },
+   "resolved": [],
+   "prevalence": 0.03128257761954696,
+   "inspection_rate": 0.1259044985409692,
+   "audit_rate": 0.2961512400599217,
+   "band_share": 0.229317
+  }
+ }
+}

@@ -1,0 +1,9 @@
+2026-12-25T18:41:13Z  N14 start, parts AB (API cost 0)
+A rate 29.6: {'plain_band': 90.61, 'exact_band': 90.63, 'infinite_band': 0.0, 'half_plain_band': 3.09, 'half_exact_band': 3.11, 'plain_out': 89.94, 'exact_out': 89.95, 'infinite_out': 0.0, 'half_plain_out': 0.5, 'half_exact_out': 0.51}
+A rate 5: {'plain_band': 89.99, 'exact_band': 90.33, 'infinite_band': 0.0, 'half_plain_band': 3.12, 'half_exact_band': 3.35, 'plain_out': 88.93, 'exact_out': 89.14, 'infinite_out': 0.0, 'half_plain_out': 0.89, 'half_exact_out': 0.9}
+A rate 2: {'plain_band': 89.98, 'exact_band': 90.85, 'infinite_band': 0.02, 'half_plain_band': 3.58, 'half_exact_band': 4.05, 'plain_out': 87.54, 'exact_out': 88.82, 'infinite_out': 0.0, 'half_plain_out': 1.64, 'half_exact_out': 1.73}
+B clr reranked minus field +0.6 +/- 2.4
+B clr fixed minus field +14.1 +/- 2.5
+B des reranked minus field -16.2 +/- 1.8
+B des fixed minus field -11.8 +/- 1.9
+2026-12-25T18:42:11Z  N14 end. wall 58 s

@@ -1,0 +1,23 @@
+2026-12-25T16:59:09Z  N12 start (API cost 0)
+A. calibration within strata, without and with the weights 1/e_p (nominal 90; N=40000)
+  rate 29.6%: absolute residual, band 93.6 -> 90.6, outside 94.6 -> 89.9, half-width band 4.83 -> 3.09, outside 1.14 -> 0.50 | adaptive (6 seeds), band 94.6 -> 94.6, outside 96.3 -> 96.3 | band calibration cases 1266
+  rate    5%: absolute residual, band 95.1 -> 90.0, outside 95.6 -> 88.9, half-width band 6.91 -> 3.12, outside 2.31 -> 0.89 | adaptive (6 seeds), band 91.8 -> 91.1, outside 92.5 -> 92.4 | band calibration cases 256
+  rate    2%: absolute residual, band 95.7 -> 90.0, outside 93.8 -> 87.5, half-width band 7.86 -> 3.58, outside 2.63 -> 1.64 | adaptive (6 seeds), band 94.5 -> 93.6, outside 93.8 -> 94.0 | band calibration cases 110
+B and C. stress tests: half-width of the band interval; plain and corrected quantile
+  overlap        1  calibration cases   639  half-width   4.49  coverage 93.0 | corrected quantile: finite in 6 of 6 seeds, coverage 93.2
+  overlap        0  calibration cases   338  half-width   4.92  coverage 93.6 | corrected quantile: finite in 6 of 6 seeds, coverage 93.8
+  overlap       -1  calibration cases   152  half-width   5.96  coverage 94.3 | corrected quantile: finite in 6 of 6 seeds, coverage 94.8
+  overlap       -2  calibration cases    58  half-width   7.43  coverage 94.4 | corrected quantile: finite in 6 of 6 seeds, coverage 94.8
+  overlap       -3  calibration cases    20  half-width   8.00  coverage 94.0 | corrected quantile: finite in 6 of 6 seeds, coverage 95.5
+  overlap       -4  calibration cases     8  half-width  13.10  coverage 89.5 | corrected quantile: finite in 2 of 6 seeds, coverage 98.0
+  size        2000  calibration cases    65  half-width   4.57  coverage 92.7 | corrected quantile: finite in 8 of 8 seeds, coverage 93.4
+  size        5000  calibration cases   160  half-width   4.18  coverage 92.3 | corrected quantile: finite in 8 of 8 seeds, coverage 92.9
+  size       10000  calibration cases   310  half-width   5.52  coverage 93.9 | corrected quantile: finite in 8 of 8 seeds, coverage 94.1
+  size       20000  calibration cases   638  half-width   4.50  coverage 92.7 | corrected quantile: finite in 8 of 8 seeds, coverage 92.9
+  size       40000  calibration cases  1275  half-width   4.76  coverage 93.3 | corrected quantile: finite in 8 of 8 seeds, coverage 93.4
+  mislabel    0.00  calibration cases  1241  half-width   4.72  coverage 93.4 | corrected quantile: finite in 6 of 6 seeds, coverage 93.4
+  mislabel    0.05  calibration cases  1293  half-width   4.37  coverage 92.5 | corrected quantile: finite in 6 of 6 seeds, coverage 92.5
+  mislabel    0.10  calibration cases  1342  half-width   4.06  coverage 91.5 | corrected quantile: finite in 6 of 6 seeds, coverage 91.5
+  mislabel    0.20  calibration cases  1452  half-width   3.45  coverage 89.7 | corrected quantile: finite in 6 of 6 seeds, coverage 89.7
+  mislabel    0.40  calibration cases  1677  half-width   2.47  coverage 87.7 | corrected quantile: finite in 6 of 6 seeds, coverage 87.8
+2026-12-25T17:00:29Z  N12 end. total wall 80 s

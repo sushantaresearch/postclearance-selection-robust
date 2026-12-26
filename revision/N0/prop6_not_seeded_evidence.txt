@@ -1,0 +1,13 @@
+Evidence: the archived paper1_prop6_verify.py prints different numbers on every run.
+Made 25 Dec 2026 by code from five runs of the unchanged script (commit c7950af) in the pinned environment, cloud workspace.
+Cause (read from the source, line 24-25): the reference model is HistGradientBoostingRegressor(max_depth=3, learning_rate=0.07,
+max_iter=400, min_samples_leaf=80) with no random_state. With 300,000 rows scikit-learn turns early stopping on and draws a
+random validation split, so the fitted model, and every number that follows, changes from run to run.
+No number of the manuscript and none of the 38 June checks comes from this script.
+
+run                          tau2   omega2   b_prec       b*  pi_B*b*   PART 3 line at b = b*
+N0 run, 2 threads           5.764   22.807   0.0751   0.0751   0.0172   b=0.0751: SE=0.1565 (FAIL)  overcov=+0.001 (OK)  both=False
+extra run, 2 threads        5.646   22.887   0.0753   0.0753   0.0173   b=0.0753: SE=0.1628 (FAIL)  overcov=+0.002 (OK)  both=False
+extra run, 1 thread         5.782   22.788   0.0750   0.0750   0.0172   b=0.0750: SE=0.1542 (FAIL)  overcov=+0.000 (OK)  both=False
+extra run, 4 threads        5.362   22.946   0.0754   0.0754   0.0173   b=0.0754: SE=0.1631 (FAIL)  overcov=-0.002 (OK)  both=False
+extra run, 12 threads       5.708   22.932   0.0755   0.0755   0.0173   b=0.0755: SE=0.1597 (FAIL)  overcov=+0.000 (OK)  both=False

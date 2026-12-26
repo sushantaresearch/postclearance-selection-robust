@@ -1,0 +1,24 @@
+2026-12-25T11:22:30Z  N5 start (API cost 0; spend cap 0.00 USD)
+2026-12-25T11:22:55Z  K=2 done (elapsed 24 s)
+2026-12-25T11:23:16Z  K=5 done (elapsed 46 s)
+2026-12-25T11:24:02Z  K=10 done (elapsed 91 s)
+2026-12-25T11:24:13Z  split 40/30/30 (archived) done (elapsed 103 s)
+2026-12-25T11:24:24Z  split 50/25/25 done (elapsed 114 s)
+2026-12-25T11:24:35Z  split 60/20/20 done (elapsed 124 s)
+
+N5 SUMMARY
+Part K. design estimator, realistic regime, N=60000, 12 seeds (+/- is 1.96 x SD / sqrt(seeds))
+   K   bias% mean+/-hw  [min, max]        SE x sqrt(N)  SE%   95% cover: sample  population   seconds per seed
+   2     +1.7 +/-  1.8 [  -2.0,   +8.0]     3.88        5.3   12/12             11/12           1.3
+   5     +2.1 +/-  1.4 [  -1.5,   +6.3]     3.78        5.2   12/12             11/12           1.8
+  10     +2.0 +/-  1.4 [  -1.5,   +5.9]     3.78        5.2   12/12             11/12           3.7
+Part S. conformal split, realistic regime, N=40000, nominal 90%; coverage in %
+  split                 marginal clearance: all / band   weighted marginal: band   within strata: band [min, max] / outside   band cal. points
+  40/30/30 (archived)    93.4 /  84.8                     78.9                      93.6 [ 91.6,  94.9] /  94.6               1266
+  50/25/25               93.0 /  83.5                     77.9                      93.4 [ 91.1,  94.7] /  94.6               1058
+  60/20/20               93.0 /  83.2                     77.0                      92.8 [ 91.0,  94.2] /  94.4                847
+  split                 adaptive intervals: band / outside / all   median width   duty% in deferred set: defer 10% / defer 30%
+  40/30/30 (archived)    94.6 /  96.3 /  95.9                         0.00          76.7 /  92.0
+  50/25/25               94.9 /  96.6 /  96.2                         0.00          79.0 /  93.8
+  60/20/20               94.7 /  97.4 /  96.8                         0.00          78.3 /  92.6
+2026-12-25T11:24:35Z  N5 end. total wall 124 s

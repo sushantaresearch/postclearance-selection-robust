@@ -1,0 +1,2 @@
+known audit probability, no outcome model, 4000 draws: mean error +0.03 +/- 0.19 percent, median +0.03, sd 6.15
+known audit probability, cross-fitted outcome model, 33 draws: mean error +0.55 +/- 2.57 percent, median +0.89, sd 7.53

@@ -1,0 +1,10 @@
+regime,quantity,mean,minimum,maximum
+benign,outside_over_all,1,1,1
+benign,inspected_over_outside,2.980959229,2.738149685,3.331819038
+benign,naive_error,1.980959229,1.738149685,2.331819038
+confounded,outside_over_all,1,1,1
+confounded,inspected_over_outside,3.216188527,2.953976556,3.500804051
+confounded,naive_error,2.216188527,1.953976556,2.500804051
+realistic,outside_over_all,0.3766262497,0.3391288864,0.4033245525
+realistic,inspected_over_outside,3.183415354,2.921795759,3.516037775
+realistic,naive_error,0.2001726181,0.01105783863,0.370260143

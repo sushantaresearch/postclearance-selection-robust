@@ -1,0 +1,69 @@
+--- code_archived_c7950af/paper1_backbone.py
++++ N9/code_variants/paper1_backbone.py
+@@ -1 +1,3 @@
++# R1 VARIANT of paper1_backbone.py (public repository, commit c7950af). Built by N9/make_variants.py.
++# The archived file is unchanged in code_archived_c7950af/. All changes are in VARIANTS.diff.
+ # ============================================================================
+@@ -9,2 +11,4 @@
+ N=60000; SEEDS=12
++import os; AP=float(os.environ.get("SEPS_AP","-1.2"))   # R1 variant: post-clearance audit intercept (archived value -1.2)
++print(f"[variant] post-clearance audit intercept AP={AP}")
+ EPS=1e-3; RK=dict(max_iter=120,random_state=0); RCAP=80.0
+@@ -21,3 +25,3 @@
+     Dc=rng.random(N)<np.where(cold,0.0,sig(-2.6+0.9*x_val+0.5*x_imp+(1.0 if confound else 0.0)*U-1.2*z))
+-    Dp=rng.random(N)<sig(-1.2+0.5*x_val+0.4*x_imp+1.0*cold); Db=rng.random(N)<0.20
++    Dp=rng.random(N)<sig(AP+0.5*x_val+0.4*x_imp+1.0*cold); Db=rng.random(N)<0.20
+     return dict(X=X,R=R,Dc=Dc,Dp=Dp,Db=Db,cold=cold,fraud=fraud)
+--- code_archived_c7950af/paper1_policy.py
++++ N9/code_variants/paper1_policy.py
+@@ -1 +1,3 @@
++# R1 VARIANT of paper1_policy.py (public repository, commit c7950af). Built by N9/make_variants.py.
++# The archived file is unchanged in code_archived_c7950af/. All changes are in VARIANTS.diff.
+ # ============================================================================
+@@ -17,2 +19,4 @@
+ sig = lambda v: 1 / (1 + np.exp(-v))
++import os; AP=float(os.environ.get("SEPS_AP","-1.2"))   # R1 variant: post-clearance audit intercept (archived value -1.2)
++print(f"[variant] post-clearance audit intercept AP={AP}")
+ 
+@@ -29,3 +33,3 @@
+     Dc = rng.random(N) < np.where(cold, 0.0, sig(-2.6 + 0.9 * x_val + 0.5 * x_imp + (1.0 if confound else 0.0) * U - 1.2 * z))
+-    Dp = rng.random(N) < sig(-1.2 + 0.5 * x_val + 0.4 * x_imp + 1.0 * cold)
++    Dp = rng.random(N) < sig(AP + 0.5 * x_val + 0.4 * x_imp + 1.0 * cold)
+     Db = rng.random(N) < 0.20
+--- code_archived_c7950af/paper1_coverage.py
++++ N9/code_variants/paper1_coverage.py
+@@ -1 +1,3 @@
++# R1 VARIANT of paper1_coverage.py (public repository, commit c7950af). Built by N9/make_variants.py.
++# The archived file is unchanged in code_archived_c7950af/. All changes are in VARIANTS.diff.
+ # ============================================================================
+@@ -63,2 +65,4 @@
+ ALPHA = 0.10  # nominal 90% prediction intervals
++import os; AP=float(os.environ.get("SEPS_AP","-1.2"))   # R1 variant: post-clearance audit intercept (archived value -1.2)
++print(f"[variant] post-clearance audit intercept AP={AP}")
+ 
+@@ -92,3 +96,3 @@
+     Dc = rng.random(N) < e_clr
+-    e_pca = sig(-1.2 + 0.5 * x_val + 0.4 * x_imp + cold_pca * cold)
++    e_pca = sig(AP + 0.5 * x_val + 0.4 * x_imp + cold_pca * cold)
+     Dp = rng.random(N) < e_pca
+--- code_archived_c7950af/paper1_prop6_verify.py
++++ N9/code_variants/paper1_prop6_verify.py
+@@ -1 +1,3 @@
++# R1 VARIANT of paper1_prop6_verify.py (public repository, commit c7950af). Built by N9/make_variants.py.
++# The archived file is unchanged in code_archived_c7950af/. All changes are in VARIANTS.diff.
+ # Proposition 6 verification: minimum audit-allocation rule for the blind band.
+@@ -6,2 +8,4 @@
+ from sklearn.ensemble import HistGradientBoostingRegressor
++import os; EXTRA_B=[round(float(x),4) for x in os.environ.get("SEPS_P6_EXTRA_B","").split(",") if x.strip()]   # R1 variant: extra band audit rates for PART 3
++print(f"[variant] extra band audit rates in PART 3: {EXTRA_B}")
+ 
+@@ -24,3 +28,3 @@
+ mbar=HistGradientBoostingRegressor(max_depth=3,learning_rate=0.07,max_iter=MBAR_ITERS,
+-                                   min_samples_leaf=80).fit(Xr,Rr)
++                                   min_samples_leaf=80,random_state=0).fit(Xr,Rr)   # R1 variant: seed fixed
+ 
+@@ -70,3 +74,3 @@
+ print(f"  precision floor sqrt(tau2/n_B)={s_floor:.4f}  b_prec={b_prec:.4f}  b_conf={b_conf:.4f}  b*={b_star:.4f}  pi_B*b*={pi_B*b_star:.4f}")
+-for b in sorted(set([max(0.005,round(0.5*b_star,4)),round(b_star,4),round(1.5*b_star,4),round(2*b_star,4)])):
++for b in sorted(set([max(0.005,round(0.5*b_star,4)),round(b_star,4),round(1.5*b_star,4),round(2*b_star,4)]+EXTRA_B)):
+     est=np.empty(200)

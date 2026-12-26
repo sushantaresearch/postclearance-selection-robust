@@ -1,0 +1,45 @@
+part,setting,quantity,value
+F,120 cases of N8,cases,120
+F,120 cases of N8,earlier_crossing,0
+F,120 cases of N8,other_end_misses,0
+F,120 cases of N8,largest_difference,0
+F,C|benign,median_reported,1.06
+F,C|benign,median_first,1.06
+F,C|benign,found_reported,12
+F,C|benign,found_first,12
+F,C|confounded,median_reported,1.65
+F,C|confounded,median_first,1.65
+F,C|confounded,found_reported,12
+F,C|confounded,found_first,12
+F,C|realistic,median_reported,2.7
+F,C|realistic,median_first,2.7
+F,C|realistic,found_reported,9
+F,C|realistic,found_first,9
+F,D|0.00,median_reported,1.09
+F,D|0.00,median_first,1.09
+F,D|0.00,found_reported,12
+F,D|0.00,found_first,12
+F,D|0.30,median_reported,1.26
+F,D|0.30,median_first,1.26
+F,D|0.30,found_reported,12
+F,D|0.30,found_first,12
+F,D|0.60,median_reported,1.5
+F,D|0.60,median_first,1.5
+F,D|0.60,found_reported,12
+F,D|0.60,found_first,12
+F,D|0.90,median_reported,1.725
+F,D|0.90,median_first,1.725
+F,D|0.90,found_reported,12
+F,D|0.90,found_first,12
+F,D|1.20,median_reported,1.925
+F,D|1.20,median_first,1.925
+F,D|1.20,found_reported,12
+F,D|1.20,found_first,12
+F,D|1.60,median_reported,2.15
+F,D|1.60,median_first,2.15
+F,D|1.60,found_reported,12
+F,D|1.60,found_first,12
+F,D|2.00,median_reported,2.3
+F,D|2.00,median_first,2.3
+F,D|2.00,found_reported,12
+F,D|2.00,found_first,12

@@ -1,0 +1,31 @@
+{
+ "archived": {
+  "target": null,
+  "a_p": -1.2,
+  "rate_realistic": 0.296158116006245,
+  "rate_band": 0.45441805065147145,
+  "rate_outside_band": 0.24901675452420563,
+  "band_share": 0.2295085881679675,
+  "rate_no_band_regimes": 0.24901675452420563
+ },
+ "rate05": {
+  "target": 0.05,
+  "a_p": -3.44,
+  "a_p_unrounded": -3.43980991237558,
+  "rate_realistic": 0.04999129622688642,
+  "rate_band": 0.09289718027290585,
+  "rate_outside_band": 0.037210791836725675,
+  "band_share": 0.2295085881679675,
+  "rate_no_band_regimes": 0.037210791836725675
+ },
+ "rate02": {
+  "target": 0.02,
+  "a_p": -4.412,
+  "a_p_unrounded": -4.411670491761043,
+  "rate_realistic": 0.019993648500439803,
+  "rate_band": 0.038209588421000605,
+  "rate_outside_band": 0.014567611831997581,
+  "band_share": 0.2295085881679675,
+  "rate_no_band_regimes": 0.014567611831997581
+ }
+}

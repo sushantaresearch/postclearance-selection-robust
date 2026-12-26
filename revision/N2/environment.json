@@ -1,0 +1,25 @@
+{
+ "made_utc": "2026-12-25T11:20:18.465339+00:00",
+ "python": "3.12.13",
+ "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+ "cpus": 2,
+ "threads_env": {
+  "OMP_NUM_THREADS": "2",
+  "OPENBLAS_NUM_THREADS": null,
+  "MKL_NUM_THREADS": null
+ },
+ "packages": {
+  "numpy": "2.0.2",
+  "sklearn": "1.6.1",
+  "scipy": "1.18.1",
+  "matplotlib": "3.10.8",
+  "joblib": "1.6.0",
+  "threadpoolctl": "3.8.0"
+ },
+ "archived_commit": "c7950afc7dd43036ffbf81a1ddd5ef768401f481",
+ "api_cost_usd": 0.0,
+ "api_spend_cap_usd": 0.0,
+ "script": "run_n2.py",
+ "script_sha256": "48377d2b3848dd2e34361df30f4ae658cb4c2551b1cd068672b888f37fbd8be3",
+ "lib_sha256": "bacfba23ca1e5743bde50a4cb96ca70d43c2ccf4a5a3ed5190798397eca8dff7"
+}

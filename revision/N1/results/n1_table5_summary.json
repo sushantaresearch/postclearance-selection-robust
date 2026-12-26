@@ -1,0 +1,115 @@
+{
+ "settings": {
+  "hgb": {
+   "max_iter": 120,
+   "random_state": 0
+  },
+  "rf": {
+   "n_estimators": 200,
+   "random_state": 0,
+   "n_jobs": -1
+  },
+  "calibration": {
+   "method": "sigmoid",
+   "cv": 3
+  },
+  "logistic": {
+   "max_iter": 1000
+  },
+  "ridge": {}
+ },
+ "rows": [
+  {
+   "learner": "Gradient boosting (HGB)",
+   "key": "hgb",
+   "seeds": 8,
+   "N": 40000,
+   "Clearance IPW": -52.802187733952806,
+   "Clearance IPW halfwidth": 2.150296479051951,
+   "Clearance IPW printed": -52.8,
+   "Clearance IPW same as printed": true,
+   "Clearance AIPW": -49.96183385740047,
+   "Clearance AIPW halfwidth": 4.5146756812819175,
+   "Clearance AIPW printed": -50.0,
+   "Clearance AIPW same as printed": true,
+   "Design (post-clr)": 2.641747205907424,
+   "Design (post-clr) halfwidth": 2.3315007007812762,
+   "Design (post-clr) printed": 2.6,
+   "Design (post-clr) same as printed": true,
+   "design min": -2.5949611196748332,
+   "design max": 6.319509301927062,
+   "share of clearance probabilities clipped at 0.001": 2.1875e-05,
+   "share of post-clearance probabilities clipped at 0.001": 0.0,
+   "seconds per seed": 5.336009711027145
+  },
+  {
+   "learner": "Random forest",
+   "key": "rf",
+   "seeds": 8,
+   "N": 40000,
+   "Clearance IPW": -75.45480307683601,
+   "Clearance IPW halfwidth": 2.109054116740326,
+   "Clearance IPW printed": -75.5,
+   "Clearance IPW same as printed": true,
+   "Clearance AIPW": -57.89594476689672,
+   "Clearance AIPW halfwidth": 3.524761699397835,
+   "Clearance AIPW printed": -57.9,
+   "Clearance AIPW same as printed": true,
+   "Design (post-clr)": -1.8200028372462684,
+   "Design (post-clr) halfwidth": 3.0865393597337887,
+   "Design (post-clr) printed": -1.8,
+   "Design (post-clr) same as printed": true,
+   "design min": -9.69243827356133,
+   "design max": 7.022247252936403,
+   "share of clearance probabilities clipped at 0.001": 0.15574062500000002,
+   "share of post-clearance probabilities clipped at 0.001": 0.000790625,
+   "seconds per seed": 83.46801969408989
+  },
+  {
+   "learner": "Random forest, calibrated",
+   "key": "rf_cal",
+   "seeds": 8,
+   "N": 40000,
+   "Clearance IPW": -42.236552151901265,
+   "Clearance IPW halfwidth": 2.606770535766077,
+   "Clearance IPW printed": -42.2,
+   "Clearance IPW same as printed": true,
+   "Clearance AIPW": -54.575407835364615,
+   "Clearance AIPW halfwidth": 2.207125258381168,
+   "Clearance AIPW printed": -54.6,
+   "Clearance AIPW same as printed": true,
+   "Design (post-clr)": -0.5506617189322697,
+   "Design (post-clr) halfwidth": 2.3473418826283394,
+   "Design (post-clr) printed": -0.6,
+   "Design (post-clr) same as printed": true,
+   "design min": -6.827081243665823,
+   "design max": 3.7762386581307887,
+   "share of clearance probabilities clipped at 0.001": 0.0,
+   "share of post-clearance probabilities clipped at 0.001": 0.0,
+   "seconds per seed": 169.38504701852798
+  },
+  {
+   "learner": "Logistic and ridge",
+   "key": "linear",
+   "seeds": 8,
+   "N": 40000,
+   "Clearance IPW": -55.43784699713215,
+   "Clearance IPW halfwidth": 1.8406902208001958,
+   "Clearance IPW printed": -55.4,
+   "Clearance IPW same as printed": true,
+   "Clearance AIPW": -63.1904339293608,
+   "Clearance AIPW halfwidth": 2.699559154710198,
+   "Clearance AIPW printed": -63.2,
+   "Clearance AIPW same as printed": true,
+   "Design (post-clr)": 18.745222716951087,
+   "Design (post-clr) halfwidth": 3.9966243606461735,
+   "Design (post-clr) printed": 18.7,
+   "Design (post-clr) same as printed": true,
+   "design min": 9.752093964118856,
+   "design max": 27.041739486198797,
+   "share of clearance probabilities clipped at 0.001": 0.0,
+   "share of post-clearance probabilities clipped at 0.001": 0.0,
+   "seconds per seed": 0.15699025988578796
+  }
+ ]
+}

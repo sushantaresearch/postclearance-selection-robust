@@ -1,0 +1,4 @@
+regime,seeds,N,"m ok, e ok","m ok, e ok halfwidth","m ok, e ok printed","m ok, e ok same as printed","m wrong, e ok","m wrong, e ok halfwidth","m wrong, e ok printed","m wrong, e ok same as printed","m ok, e wrong","m ok, e wrong halfwidth","m ok, e wrong printed","m ok, e wrong same as printed","m wrong, e wrong","m wrong, e wrong halfwidth","m wrong, e wrong printed","m wrong, e wrong same as printed"
+Benign,8,40000,-2.45567,5.34187,-2.5,True,2.02596,5.27269,2,True,0.132008,6.22917,0.1,True,102.837,10.6148,102.8,True
+Confounded,8,40000,1.94391,5.83219,1.9,True,5.20661,5.91226,5.2,True,4.11764,5.90863,4.1,True,102.653,10.7593,102.7,True
+Realistic,8,40000,-0.582828,2.11257,-0.6,True,3.51559,2.21699,3.5,True,-0.739561,2.84662,-0.7,True,113.269,3.93099,113.3,True

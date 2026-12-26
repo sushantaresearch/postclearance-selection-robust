@@ -1,0 +1,4 @@
+regime,seed_base,seeds,N,pop_mean,pop_mean_sim_se,mean_estimate,mean_bias_vs_pop_pct,mean_se,sd_estimates,sd_errors_vs_realised,rmse_vs_pop,ratio_A_se_over_sd_estimates,ratio_B_se_over_sd_errors,ratio_se_over_rmse_pop,cover90_realised,cover95_realised,cover90_pop,cover95_pop,printed_ratio
+Benign,7000,30,40000,0.0895556,0.000222641,0.0913495,2.00312,0.0103927,0.00952824,0.00613397,0.0095383,1.09072,1.69428,1.08957,30,30,28,29,1.09
+Confounded,7000,30,40000,0.1108,0.000262437,0.111735,0.843515,0.0113689,0.0109216,0.00731707,0.0107787,1.04095,1.55375,1.05476,30,30,27,30,1.04
+Realistic,7000,30,40000,0.297726,0.000476796,0.295965,-0.5913,0.0193709,0.0183338,0.0113235,0.0181114,1.05656,1.71068,1.06954,30,30,28,29,1.06

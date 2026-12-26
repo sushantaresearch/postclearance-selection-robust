@@ -1,0 +1,5 @@
+learner,key,seeds,N,Clearance IPW,Clearance IPW halfwidth,Clearance IPW printed,Clearance IPW same as printed,Clearance AIPW,Clearance AIPW halfwidth,Clearance AIPW printed,Clearance AIPW same as printed,Design (post-clr),Design (post-clr) halfwidth,Design (post-clr) printed,Design (post-clr) same as printed,design min,design max,share of clearance probabilities clipped at 0.001,share of post-clearance probabilities clipped at 0.001,seconds per seed
+Gradient boosting (HGB),hgb,8,40000,-52.8022,2.1503,-52.8,True,-49.9618,4.51468,-50,True,2.64175,2.3315,2.6,True,-2.59496,6.31951,2.1875e-05,0,5.33601
+Random forest,rf,8,40000,-75.4548,2.10905,-75.5,True,-57.8959,3.52476,-57.9,True,-1.82,3.08654,-1.8,True,-9.69244,7.02225,0.155741,0.000790625,83.468
+"Random forest, calibrated",rf_cal,8,40000,-42.2366,2.60677,-42.2,True,-54.5754,2.20713,-54.6,True,-0.550662,2.34734,-0.6,True,-6.82708,3.77624,0,0,169.385
+Logistic and ridge,linear,8,40000,-55.4378,1.84069,-55.4,True,-63.1904,2.69956,-63.2,True,18.7452,3.99662,18.7,True,9.75209,27.0417,0,0,0.15699
